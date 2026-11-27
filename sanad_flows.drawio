@@ -1,0 +1,673 @@
+<mxfile host="Electron" agent="Claude" pages="4">
+  <diagram id="sanad-parent-kid" name="Sanad - Parent &amp; Kid Flow">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="SANAD — Parent &amp; Kid Flow" style="text;html=1;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#1F3864;" vertex="1" parent="1">
+          <mxGeometry x="450" y="10" width="500" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" value="Parent creates account&#xa;&amp; links the kid device (bracelet + phone)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="560" y="70" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="Parent sets Red Zones&#xa;and a speed limit on the map" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="560" y="170" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="Kid wears the bracelet / carries the phone&#xa;Device streams location &amp; speed to Sanad Cloud" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="540" y="270" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="Danger trigger?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="580" y="380" width="240" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" value="Kid holds the bracelet&#xa;button for 10 sec (SOS)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="120" y="540" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" value="Kid enters / leaves&#xa;a Red Zone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="590" y="540" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" value="Car speed above the&#xa;limit set by the parent" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="540" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="grp" value="Bracelet connectivity (hybrid)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#B85450;dashed=1;verticalAlign=top;fontSize=12;fontStyle=2;fontColor=#B85450;" vertex="1" parent="1">
+          <mxGeometry x="100" y="620" width="500" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="Bracelet gets its location&#xa;from its own GPS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="130" y="655" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cd1" value="Paired phone nearby?&#xa;(Bluetooth)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="130" y="730" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="Send through the phone&#39;s data&#xa;(best battery, no SIM cost)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="130" y="880" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="Switch to its own 4G SIM&#xa;(Alfa / Touch)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="750" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cd2" value="Mobile data&#xa;available?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="390" y="845" width="180" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="Fallback: bracelet sends an SMS itself to the&#xa;emergency contacts with a Google Maps link&#xa;(key for Lebanon)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="350" y="1060" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="Sanad Cloud creates the alert&#xa;(type + live location + time)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="700" y="1060" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="Push notification + SMS to the parent&#xa;(mobile app, web dashboard, Android Auto)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="680" y="1170" width="340" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="voice" value="Optional: bracelet auto-calls a parent&#xa;— two-way voice (needs mic + speaker)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=11;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="1170" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" value="Parent opens the app / dashboard&#xa;and sees the kid on the live map" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="700" y="1280" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="Parent reaches the kid&#xa;within 30 sec?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="720" y="1390" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="y1" value="Parent calls the kid&#xa;and marks the alert safe" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="330" y="1415" width="230" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="y2" value="Escalate: auto-call 140 and notify the&#xa;emergency contacts with shared location" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="1415" width="250" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" value="Alert closed and saved&#xa;in the family history log" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="720" y="1570" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="n1" target="n2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="n2" target="n3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="n3" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="No — keep monitoring" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=1;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" edge="1" parent="1" source="d1" target="n3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1340" y="435" />
+              <mxPoint x="1340" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=0.5;entryY=0;fontSize=11;" edge="1" parent="1" source="d1" target="b1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=11;" edge="1" parent="1" source="d1" target="b2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0.5;entryY=0;fontSize=11;" edge="1" parent="1" source="d1" target="b3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="b1" target="c1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="c1" target="cd1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=11;" edge="1" parent="1" source="cd1" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=11;" edge="1" parent="1" source="cd1" target="c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="c3" target="cd2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=11;" edge="1" parent="1" source="cd2" target="c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=11;" edge="1" parent="1" source="cd2" target="n4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="890" />
+              <mxPoint x="650" y="1090" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c2" target="n4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="910" />
+              <mxPoint x="340" y="1020" />
+              <mxPoint x="660" y="1020" />
+              <mxPoint x="660" y="1090" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="bypasses the cloud" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;fontSize=11;dashed=1;" edge="1" parent="1" source="c4" target="n6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="1310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="b2" target="n4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="1000" />
+              <mxPoint x="850" y="1000" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" edge="1" parent="1" source="b3" target="n4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="n4" target="n5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="in parallel" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" edge="1" parent="1" source="n5" target="voice">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="voice" target="n6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="285" y="1310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="n5" target="n6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="n6" target="d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" edge="1" parent="1" source="d2" target="y1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=11;" edge="1" parent="1" source="d2" target="y2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="y1" target="n7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" edge="1" parent="1" source="y2" target="n7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="&lt;b&gt;Legend&lt;/b&gt;&amp;nbsp;&amp;nbsp;Green = parent / chosen path&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Blue = Sanad Cloud &amp; device&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Red = danger event&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Orange = offline fallback&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Purple = setup / log&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Dashed = optional&lt;br&gt;&#xa;&lt;b&gt;Why hybrid connectivity:&lt;/b&gt; 4G with a SIM (Alfa / Touch) works without the phone and is proven in kids&#39; and elderly watches. NB-IoT / LTE-M saves battery but must be confirmed as available in Lebanon. LoRa needs its own antenna network. Satellite is too costly and bulky for a bracelet. Bluetooth is cheapest with the best battery but only works when the phone is nearby — so the bracelet uses Bluetooth when the phone is near and falls back to its own 4G, then SMS, when it is not." style="text;html=1;align=left;verticalAlign=top;fontSize=12;fillColor=#F5F5F5;strokeColor=#CCCCCC;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="100" y="1680" width="1260" height="140" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sanad-individual" name="Sanad - Individual Flow">
+    <mxGraphModel dx="2298" dy="1391" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1750" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="it" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#1F3864;" value="SANAD — Individual Flow" vertex="1">
+          <mxGeometry height="40" width="520" x="450" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=13;" value="Individual user registers&#xa;and adds emergency contacts (ordered list)" vertex="1">
+          <mxGeometry height="60" width="320" x="550" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="Wears the bracelet + phone app&#xa;Sensors monitor motion, falls and location" vertex="1">
+          <mxGeometry height="60" width="360" x="530" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="id1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;fontStyle=1" value="Danger event?" vertex="1">
+          <mxGeometry height="110" width="240" x="590" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="ib1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="&lt;b&gt;Manual&lt;/b&gt;&#xa;User holds the bracelet&#xa;button for 10 sec" vertex="1">
+          <mxGeometry height="75" width="250" x="160" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ib2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="&lt;b&gt;Passive — user passed out&lt;/b&gt;&#xa;Fall detected or no movement&#xa;for X minutes" vertex="1">
+          <mxGeometry height="75" width="250" x="585" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ib3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="&lt;b&gt;Check-in missed&lt;/b&gt;&#xa;No answer to the scheduled&#xa;daily check-in" vertex="1">
+          <mxGeometry height="75" width="250" x="1010" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="i3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=13;" value="Device starts a 30-second countdown&#xa;(alarm sound + vibration on bracelet and phone)" vertex="1">
+          <mxGeometry height="60" width="360" x="530" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="id2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1" value="User cancels&#xa;within 30 sec?" vertex="1">
+          <mxGeometry height="120" width="240" x="590" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="ifa" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="False alarm —&#xa;dismissed and logged" vertex="1">
+          <mxGeometry height="60" width="200" x="185" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="i4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=13;fontStyle=1" value="Alert confirmed — GPS location attached" vertex="1">
+          <mxGeometry height="55" width="280" x="570" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="iconn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=12;dashed=1;" value="Sent over the hybrid link:&#xa;phone data (Bluetooth) → bracelet&#39;s own 4G → SMS fallback with a Maps link" vertex="1">
+          <mxGeometry height="60" width="420" x="500" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="i5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="Sanad Cloud creates the alert&#xa;(type + live location + time)" vertex="1">
+          <mxGeometry height="60" width="280" x="570" y="1045" as="geometry" />
+        </mxCell>
+        <mxCell id="i6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="Emergency contacts notified:&#xa;push + SMS with the live location" vertex="1">
+          <mxGeometry height="60" width="320" x="550" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="i6b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=12;dashed=1;" value="In parallel: auto-call 140&#xa;and the first contact" vertex="1">
+          <mxGeometry height="60" width="240" x="1020" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="id3" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1" value="A contact acknowledges&#xa;within 2 minutes?" vertex="1">
+          <mxGeometry height="120" width="260" x="580" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="iy1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Contact responds, reaches the user&#xa;and confirms they are safe" vertex="1">
+          <mxGeometry height="70" width="250" x="160" y="1285" as="geometry" />
+        </mxCell>
+        <mxCell id="iy2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="Escalate: next contact in the list,&#xa;then dispatch through 140" vertex="1">
+          <mxGeometry height="70" width="250" x="1010" y="1285" as="geometry" />
+        </mxCell>
+        <mxCell id="i7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;" value="Alert closed and saved&#xa;in the user&#39;s history log" vertex="1">
+          <mxGeometry height="60" width="260" x="580" y="1450" as="geometry" />
+        </mxCell>
+        <mxCell id="g1" edge="1" parent="1" source="i1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="i2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g2" edge="1" parent="1" source="i2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="id1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3" edge="1" parent="1" source="id1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=1;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" target="i2" value="No — keep monitoring">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="335" />
+              <mxPoint x="1330" y="205" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g4" edge="1" parent="1" source="id1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=0.5;entryY=0;fontSize=11;" target="ib1" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g5" edge="1" parent="1" source="id1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=11;" target="ib2" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g6" edge="1" parent="1" source="id1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0.5;entryY=0;fontSize=11;" target="ib3" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g7" edge="1" parent="1" source="ib1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="i3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g8" edge="1" parent="1" source="ib2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="i3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g9" edge="1" parent="1" source="ib3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="i3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g10" edge="1" parent="1" source="i3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="id2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g11" edge="1" parent="1" source="id2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" target="ifa" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g12" edge="1" parent="1" source="id2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=11;" target="i4" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g13" edge="1" parent="1" source="ifa" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;dashed=1;" target="i7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="285" y="1480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g14" edge="1" parent="1" source="i4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="iconn">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g15" edge="1" parent="1" source="iconn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="i5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g16" edge="1" parent="1" source="i5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="i6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g17" edge="1" parent="1" source="i6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=1;" target="i6b">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g18" edge="1" parent="1" source="i6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="id3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g19" edge="1" parent="1" source="i6b" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;dashed=1;" target="id3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g20" edge="1" parent="1" source="id3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" target="iy1" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g21" edge="1" parent="1" source="id3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=11;" target="iy2" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g22" edge="1" parent="1" source="iy1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="i7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g23" edge="1" parent="1" source="iy2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="i7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inote" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=12;fillColor=#F5F5F5;strokeColor=#CCCCCC;spacing=10;" value="&lt;b&gt;Legend&lt;/b&gt;&amp;nbsp;&amp;nbsp;Green = user / safe outcome&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Blue = Sanad Cloud&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Red = danger event / escalation&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Orange = countdown &amp;amp; offline fallback&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Purple = log / optional&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Dashed = parallel or optional path&lt;br&gt;&#xa;&lt;b&gt;Difference from the kid flow:&lt;/b&gt; there is no parent in the middle — the alert goes straight to the user&#39;s own ordered contact list and to 140. The 30-second cancel window exists because passive detection (falls, no movement) produces false alarms; the manual SOS also passes through it so a wrong press can be undone.&#xa;&lt;br&gt;&lt;b&gt;Same hardware as the kid bracelet:&lt;/b&gt; GPS + BLE + 4G SIM, with the SMS fallback for areas with no data." vertex="1">
+          <mxGeometry height="140" width="1260" x="100" y="1560" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sanad-driver" name="Sanad - Driver Flow">
+    <mxGraphModel dx="1233" dy="731" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dt" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#1F3864;" value="SANAD — Driver Flow (Accident Detection)" vertex="1">
+          <mxGeometry height="40" width="700" x="495" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=13;" value="Driver registers and selects the emergency contacts&#xa;to notify in an accident" vertex="1">
+          <mxGeometry height="60" width="440" x="575" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;" value="Installs the mobile app, plugs in the car device (OBD)&#xa;and connects Android Auto" vertex="1">
+          <mxGeometry height="60" width="440" x="575" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="While driving: phone sensors and the car plug monitor&#xa;impact, speed and the airbag signal" vertex="1">
+          <mxGeometry height="60" width="440" x="575" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="rd1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;fontStyle=1" value="Accident or SOS?" vertex="1">
+          <mxGeometry height="110" width="240" x="675" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="rt1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="&lt;b&gt;Car plug (OBD)&lt;/b&gt;&#xa;Impact, sudden deceleration&#xa;or airbag deployed" vertex="1">
+          <mxGeometry height="80" width="260" x="325" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="rt2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="&lt;b&gt;Phone sensors&lt;/b&gt;&#xa;High G-force and speed&#xa;dropping to zero" vertex="1">
+          <mxGeometry height="80" width="260" x="665" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="rt3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="&lt;b&gt;Manual SOS&lt;/b&gt;&#xa;Driver holds the button in&#xa;the app or on Android Auto" vertex="1">
+          <mxGeometry height="80" width="260" x="1005" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=13;" value="Phone and Android Auto start a 30-second countdown&#xa;Loud alarm + voice prompt + a large &quot;I&#39;M OK&quot; button on the car screen" vertex="1">
+          <mxGeometry height="70" width="480" x="555" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="rd2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1" value="Driver responds&#xa;within 30 sec?" vertex="1">
+          <mxGeometry height="120" width="240" x="675" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="rfa" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="False alarm (pothole, hard brake)&#xa;— cancelled and logged" vertex="1">
+          <mxGeometry height="70" width="280" x="120" y="855" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=13;fontStyle=1" value="Accident confirmed — driver unresponsive, trapped or injured" vertex="1">
+          <mxGeometry height="55" width="420" x="585" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="rconn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=12;dashed=1;" value="Sent over the hybrid link:&#xa;phone data → car plug&#39;s own 4G → SMS fallback with a Google Maps link" vertex="1">
+          <mxGeometry height="60" width="460" x="565" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="r6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="Sanad Cloud creates the alert&#xa;(location, time, speed before impact, severity)" vertex="1">
+          <mxGeometry height="60" width="400" x="595" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="r7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="Selected contacts notified:&#xa;push + SMS with the shared live location" vertex="1">
+          <mxGeometry height="60" width="380" x="605" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="r7b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=12;dashed=1;" value="In parallel: auto-call 140&#xa;hands-free through the car speakers&#xa;(Android Auto)" vertex="1">
+          <mxGeometry height="80" width="300" x="1150" y="1290" as="geometry" />
+        </mxCell>
+        <mxCell id="rd3" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1" value="Help acknowledged&#xa;within 2 minutes?" vertex="1">
+          <mxGeometry height="120" width="260" x="665" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="ry1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Contacts or 140 respond —&#xa;help dispatched to the location" vertex="1">
+          <mxGeometry height="70" width="280" x="120" y="1445" as="geometry" />
+        </mxCell>
+        <mxCell id="ry2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="Escalate: next contact in the list&#xa;and repeat the 140 call" vertex="1">
+          <mxGeometry height="70" width="280" x="1170" y="1445" as="geometry" />
+        </mxCell>
+        <mxCell id="r8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;" value="Alert closed — crash report saved in history&#xa;(location, speed before impact, time, who was notified)" vertex="1">
+          <mxGeometry height="70" width="440" x="575" y="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="k1" edge="1" parent="1" source="r1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="r2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k2" edge="1" parent="1" source="r2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="r3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k3" edge="1" parent="1" source="r3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="rd1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k4" edge="1" parent="1" source="rd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=1;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" target="r3" value="No — keep driving">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1570" y="435" />
+              <mxPoint x="1570" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k5" edge="1" parent="1" source="rd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=0.5;entryY=0;fontSize=11;" target="rt1" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k6" edge="1" parent="1" source="rd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=11;" target="rt2" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k7" edge="1" parent="1" source="rd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0.5;entryY=0;fontSize=11;" target="rt3" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k8" edge="1" parent="1" source="rt1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="r4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k9" edge="1" parent="1" source="rt2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="r4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k10" edge="1" parent="1" source="rt3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="r4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k11" edge="1" parent="1" source="r4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="rd2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k12" edge="1" parent="1" source="rd2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" target="rfa" value="Yes — &quot;I&#39;m OK&quot;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k13" edge="1" parent="1" source="rd2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=11;" target="r5" value="No answer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k14" edge="1" parent="1" source="rfa" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="r8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1635" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k15" edge="1" parent="1" source="r5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="rconn">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k16" edge="1" parent="1" source="rconn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="r6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k17" edge="1" parent="1" source="r6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="r7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k18" edge="1" parent="1" source="r7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="r7b">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k19" edge="1" parent="1" source="r7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="rd3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k20" edge="1" parent="1" source="r7b" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="rd3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k21" edge="1" parent="1" source="rd3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" target="ry1" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k22" edge="1" parent="1" source="rd3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=11;" target="ry2" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k23" edge="1" parent="1" source="ry1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="r8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k24" edge="1" parent="1" source="ry2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="r8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rnote" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=12;fillColor=#F5F5F5;strokeColor=#CCCCCC;spacing=10;" value="&lt;b&gt;Legend&lt;/b&gt;&amp;nbsp;&amp;nbsp;Green = driver / safe outcome&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Blue = Sanad Cloud &amp;amp; sensors&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Red = accident / escalation&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Orange = countdown &amp;amp; offline fallback&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Purple = setup, log, optional&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Dashed = parallel or optional path&lt;br&gt;&#xa;&lt;b&gt;The logic is inverted compared with the other flows:&lt;/b&gt; here silence means danger. The kid and elderly flows wait for someone to raise an alarm; this one raises the alarm automatically and waits for the driver to cancel it. That is why the &quot;I&#39;M OK&quot; button must be large, voice-promptable and reachable on the car screen.&lt;br&gt;&#xa;&lt;b&gt;Two detection sources on purpose:&lt;/b&gt; the car plug is far more accurate (airbag and OBD data) but needs the car; the phone works in any car, including a taxi or a friend&#39;s car, at the cost of more false alarms — which is exactly what the 30-second window absorbs.&lt;br&gt;&#xa;&lt;b&gt;Open question for the prototype:&lt;/b&gt; if the phone is thrown or destroyed in the impact, the car plug must be able to send the alert on its own — so it needs its own SIM, not only Bluetooth to the phone." vertex="1">
+          <mxGeometry height="165" width="1480" x="60" y="1720" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sanad-elderly" name="Sanad - Elderly Flow">
+    <mxGraphModel dx="3151" dy="1869" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="et" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#1F3864;" value="SANAD — Elderly Flow" vertex="1">
+          <mxGeometry height="40" width="500" x="545" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="q1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=13;" value="Elderly user and a linked caregiver / family member register&#xa;(caregiver has the dashboard, the elderly user has one simple button)" vertex="1">
+          <mxGeometry height="60" width="440" x="575" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="q2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;" value="Caregiver sets the safe zone (home), check-in times&#xa;and medication reminders" vertex="1">
+          <mxGeometry height="60" width="440" x="575" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="q3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="User wears the pendant / bracelet&#xa;GPS, fall sensor, inactivity and battery monitored" vertex="1">
+          <mxGeometry height="60" width="400" x="595" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="dh1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=12;dashed=1;" value="Device not worn, or battery&#xa;low for X hours" vertex="1">
+          <mxGeometry height="60" width="240" x="60" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="dh2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=12;dashed=1;" value="Caregiver gets a low-priority&#xa;reminder (not an emergency)" vertex="1">
+          <mxGeometry height="60" width="240" x="60" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="qd1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;fontStyle=1" value="Event detected?" vertex="1">
+          <mxGeometry height="110" width="240" x="675" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="tb1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="&lt;b&gt;Manual SOS&lt;/b&gt;&#xa;Holds the single big&#xa;button for 10 sec" vertex="1">
+          <mxGeometry height="80" width="240" x="55" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="tb2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="&lt;b&gt;Fall detected&lt;/b&gt;&#xa;Sudden impact then&#xa;no movement" vertex="1">
+          <mxGeometry height="80" width="240" x="365" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="tb3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="&lt;b&gt;Inactivity&lt;/b&gt;&#xa;No movement at all&#xa;for X hours" vertex="1">
+          <mxGeometry height="80" width="240" x="675" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="tb4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="&lt;b&gt;Left the safe zone&lt;/b&gt;&#xa;Wandering away from&#xa;home (dementia risk)" vertex="1">
+          <mxGeometry height="80" width="240" x="985" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="tb5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="&lt;b&gt;Missed check-in&lt;/b&gt;&#xa;No answer to the check-in&#xa;or medication reminder" vertex="1">
+          <mxGeometry height="80" width="240" x="1295" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="q4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=13;" value="60-second countdown — loud alarm, strong vibration&#xa;and one large CANCEL button on the pendant" vertex="1">
+          <mxGeometry height="60" width="400" x="595" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="qd2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1" value="User cancels&#xa;within 60 sec?" vertex="1">
+          <mxGeometry height="120" width="240" x="675" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="qfa" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="False alarm — logged and shown&#xa;in the caregiver&#39;s weekly report" vertex="1">
+          <mxGeometry height="70" width="260" x="130" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="q5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=13;fontStyle=1" value="Alert confirmed — GPS location and home address attached" vertex="1">
+          <mxGeometry height="55" width="380" x="605" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="qconn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=12;dashed=1;" value="Sent over the hybrid link:&#xa;phone data (Bluetooth) → pendant&#39;s own 4G → SMS fallback with a Maps link" vertex="1">
+          <mxGeometry height="60" width="440" x="575" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="q6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="Sanad Cloud creates the alert&#xa;(type + live location + time)" vertex="1">
+          <mxGeometry height="60" width="280" x="655" y="1155" as="geometry" />
+        </mxCell>
+        <mxCell id="q7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="Caregiver and family notified:&#xa;push + SMS with the live location" vertex="1">
+          <mxGeometry height="60" width="360" x="615" y="1265" as="geometry" />
+        </mxCell>
+        <mxCell id="qv" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=12;dashed=1;" value="In parallel: the pendant auto-answers&#xa;a two-way voice call, so the caregiver&#xa;can hear and speak to the user" vertex="1">
+          <mxGeometry height="80" width="300" x="1140" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="qd3" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1" value="Caregiver acknowledges&#xa;within 2 minutes?" vertex="1">
+          <mxGeometry height="120" width="260" x="665" y="1385" as="geometry" />
+        </mxCell>
+        <mxCell id="qy1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Caregiver reaches the user&#xa;and resolves the alert" vertex="1">
+          <mxGeometry height="70" width="260" x="130" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="qy2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="Escalate: next caregiver in the list,&#xa;then auto-call 140 with the&#xa;location and the home address" vertex="1">
+          <mxGeometry height="80" width="280" x="1180" y="1405" as="geometry" />
+        </mxCell>
+        <mxCell id="q8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;" value="Alert closed and logged&#xa;Included in the weekly activity report sent to the family" vertex="1">
+          <mxGeometry height="70" width="400" x="595" y="1560" as="geometry" />
+        </mxCell>
+        <mxCell id="h1" edge="1" parent="1" source="q1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="q2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h2" edge="1" parent="1" source="q2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="q3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3" edge="1" parent="1" source="q3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="qd1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h4" edge="1" parent="1" source="q3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" target="dh1" value="device health">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h5" edge="1" parent="1" source="dh1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="dh2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h6" edge="1" parent="1" source="qd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=1;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" target="q3" value="No — keep monitoring">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1600" y="435" />
+              <mxPoint x="1600" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h7" edge="1" parent="1" source="qd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=0.5;entryY=0;fontSize=11;" target="tb1" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h8" edge="1" parent="1" source="qd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=0.5;entryY=0;fontSize=11;" target="tb2" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9" edge="1" parent="1" source="qd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=11;" target="tb3" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h10" edge="1" parent="1" source="qd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0.5;entryY=0;fontSize=11;" target="tb4" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h11" edge="1" parent="1" source="qd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0.5;entryY=0;fontSize=11;" target="tb5" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h12" edge="1" parent="1" source="tb1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="q4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h13" edge="1" parent="1" source="tb2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="q4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h14" edge="1" parent="1" source="tb3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="q4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h15" edge="1" parent="1" source="tb4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="q4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h16" edge="1" parent="1" source="tb5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="q4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h17" edge="1" parent="1" source="q4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="qd2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h18" edge="1" parent="1" source="qd2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" target="qfa" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h19" edge="1" parent="1" source="qd2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=11;" target="q5" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h20" edge="1" parent="1" source="qfa" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="q8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1595" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h21" edge="1" parent="1" source="q5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="qconn">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h22" edge="1" parent="1" source="qconn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="q6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h23" edge="1" parent="1" source="q6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="q7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h24" edge="1" parent="1" source="q7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="qv">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h25" edge="1" parent="1" source="q7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="qd3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h26" edge="1" parent="1" source="qv" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="qd3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h27" edge="1" parent="1" source="qd3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;fontSize=11;" target="qy1" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h28" edge="1" parent="1" source="qd3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=11;" target="qy2" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h29" edge="1" parent="1" source="qy1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="q8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h30" edge="1" parent="1" source="qy2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="q8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qnote" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=12;fillColor=#F5F5F5;strokeColor=#CCCCCC;spacing=10;" value="&lt;b&gt;Legend&lt;/b&gt;&amp;nbsp;&amp;nbsp;Green = user / safe outcome&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Blue = Sanad Cloud&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Red = danger event / escalation&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Orange = countdown, device health &amp;amp; offline fallback&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Purple = setup, log, optional&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Dashed = parallel or non-emergency path&lt;br&gt;&#xa;&lt;b&gt;What makes this different from the individual flow:&lt;/b&gt; a caregiver sits on the other side, like the parent does for a kid, but the elderly user keeps control through the cancel button. The countdown is 60 seconds instead of 30, because reaction time is slower. Two extra triggers matter here — leaving the safe zone (wandering) and a missed medication or check-in — and the pendant auto-answers a voice call so the caregiver can hear the situation even if the user cannot press anything.&lt;br&gt;&#xa;&lt;b&gt;Device health is a separate, non-emergency path:&lt;/b&gt; a pendant left on a table or with a flat battery is the most common real-world failure, so the caregiver is reminded before an emergency ever happens." vertex="1">
+          <mxGeometry height="150" width="1480" x="55" y="1680" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

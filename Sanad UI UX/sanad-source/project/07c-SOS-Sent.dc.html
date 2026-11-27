@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SOS, triggered</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+button,input,select{font:inherit;color:inherit;margin:0}
+button{cursor:pointer}
+h1,h2,h3,p{margin:0}
+.mono{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;direction:ltr;unicode-bidi:isolate}
+@keyframes sn-pulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(2.6);opacity:0}}
+</style>
+</helmet>
+<div dir="ltr" lang="en" style="width:390px;height:844px;position:relative;overflow:hidden;display:flex;flex-direction:column;background:#FFFFFF;color:#101D36;font-family:'IBM Plex Sans','IBM Plex Sans Arabic',system-ui,sans-serif;font-size:15px;line-height:20px;-webkit-font-smoothing:antialiased"><div style="height:44px;flex:none"></div><div style="height:48px;flex:none;display:flex;align-items:center;gap:4px;padding-inline:8px 20px"><a href="#" aria-label="Back" style="width:44px;height:44px;flex:none;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#101D36;flex:none;display:block"><path d="M18.75 5.25 5.25 18.75M5.25 5.25l13.5 13.5"/></svg></a><div style="flex:1"></div></div>
+<div style="flex:none;padding:8px 20px 0"><div><h1 style="font-size:24px;line-height:30px;font-weight:600;color:#101D36;">SOS sent</h1><p style="margin-top:8px;font-size:15px;line-height:20px;font-weight:400;color:#45526B;">Your family is being alerted with your location now.</p></div></div>
+<div style="flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px">
+<div style="position:relative;width:264px;height:264px;flex:none">
+<svg width="264" height="264" viewBox="0 0 264 264" aria-hidden="true" style="position:absolute;left:0;top:0;transform:rotate(-90deg)"><circle cx="132" cy="132" r="126" fill="none" stroke="#FDECEC" stroke-width="10"/><circle cx="132" cy="132" r="126" fill="none" stroke="#EF4444" stroke-width="10" stroke-dasharray="791.7" style="stroke-dashoffset:0px"/></svg>
+<button type="button" aria-label="SOS. Press and hold for 2 seconds" style="position:absolute;left:24px;top:24px;width:216px;height:216px;padding:0;border:0;border-radius:50%;background:#EF4444;touch-action:none;user-select:none;-webkit-user-select:none"><span style="font-size:44px;line-height:48px;font-weight:600;letter-spacing:0.06em;color:#FFFFFF">SOS</span></button>
+</div>
+<div style="font-size:17px;line-height:24px;font-weight:500;color:#C81E1E;">Sent at <span class="mono">14:02:41</span></div>
+</div>
+<div style="flex:none;padding:0 20px 24px"><div style="display:flex;flex-direction:column;gap:8px"><a href="09-Emergency-Self.dc.html" style="height:52px;flex:none;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;padding:0 16px;font-size:17px;line-height:24px;font-weight:500;background:#2563EB;color:#FFFFFF;border:1px solid #2563EB;"><span>See who was alerted</span></a><button type="button" style="height:52px;flex:none;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;padding:0 16px;font-size:17px;line-height:24px;font-weight:500;background:#FFFFFF;color:#101D36;border:1px solid #C5CFDE;"><span>I’m safe, cancel the SOS</span></button></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

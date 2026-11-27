@@ -1,0 +1,233 @@
+Sanad
+
+1-Users:
+a- Drivers
+b- Families 
+c- Kids
+d- Individual 
+e- Elderly people 
+
+2- Features 
+a- Driver Features
+Accident detected through device or mobile phone -> Phone will give 30sec for the user to interact -> Notify selected contacts with shared location -> call 140 or contacts
+
+b- Family Features
+Parents can monitor kids location
+Parents can select red zones 
+Parents can monitor using dashboard and mobile phone
+Kids can send notification to parents through a bracelet if in danger (They hold for 10sec) 
+Parents can see cars speed for kids
+
+c- Individuals
+Hold bracelet if in danger and send notification
+Send notification if user is passed 
+
+d- Android Auto
+Notify and call if accidents 
+Notify and call if in danger 
+
+
+Mobile App (Android & IOS)
+Android Auto 
+Web app 
+Admin Dashboard 
+Informative Website 
+
+
+Hardwar 
+Bracelet
+Car plug
+
+Costs
+Protype for hardware
+Cloud
+SMS
+Play store 
+
+Test
+Test@123
+
+
+Your list covers the core idea. For a proposal, these are the gaps:
+
+- Elderly people are listed as users but have no features.
+- The kids' side is missing. Only the parents' view is described.
+- Things that apply to everyone are missing: SOS button, medical info, offline fallback.
+- Business model (how it makes money) is missing.
+- Costs leave out several real items: certification, SIM plans for devices, the iOS store fee, legal.
+- Technical limits that investors will ask about aren't covered.
+
+Adjusted version
+
+Sanad: personal safety platform for Lebanon
+
+0. Problem and solution (opening slides)
+
+- In an accident, fall or emergency, the person often can't call for help, and family finds out late.
+- Lebanon-specific issues: road accident rate, unreliable mobile data, power cuts, many elderly people living alone while family is abroad.
+- Sanad detects the emergency automatically, alerts family and 140 with the GPS location, and keeps working over SMS when there's no internet.
+
+1. Users
+
+a. Drivers
+b. Families (parents)
+c. Kids / teens
+d. Individuals (women walking alone, people living alone, travellers)
+e. Elderly people
+f. Emergency contacts (added): people who receive alerts but may not have the app, so they get them by SMS
+g. Admins / operators (added): the team monitoring incidents on the dashboard
+
+2. Features
+
+Common to all users (added)
+- SOS button in the app, with a 10-second hold to avoid accidental triggers
+- Emergency contacts list with priority order (who gets called first)
+- Medical profile: blood type, allergies, conditions, medication, shared with responders during an incident
+- Incident history and timeline
+- Offline fallback: SMS alerts when there's no data
+- Arabic / English (French optional)
+
+a. Drivers
+- Accident detected by the car plug or the phone → 30-second countdown with sound and vibration → no response → notify selected contacts with live location → call 140 and contacts
+- (added) "I'm OK" cancel, so false alarms go nowhere
+- (added) Trip history, speed and harsh braking (also feeds the parents' speed view)
+
+b. Families
+- Parents monitor kids' live location on mobile and on the web dashboard
+- Safe zones (home, school) send arrive/leave alerts. Red zones (no-go areas) send an alert when entered.
+- Kids hold the bracelet for 10 seconds when in danger → parents are notified with location
+- Parents see the car's speed when a teen is driving, (added) with an alert above a speed limit they set
+- (added) Family group by invitation, with consent from each member
+- (added) Low battery or bracelet-disconnected alert to parents
+
+c. Individuals
+- Hold the bracelet if in danger → notification
+- "Send notification if user is passed": I read this as passed out / unresponsive. Suggested wording: "No-movement detection: if the person stops moving or doesn't respond, contacts are alerted."
+- (added) Check-in / "walk me home" timer: if the person doesn't check in by a set time, contacts are alerted
+
+d. Elderly (missing, added)
+- Fall detection by bracelet or phone → countdown → family notified with location
+- Inactivity alert (no movement for X hours)
+- Daily "I'm OK" check-in
+- Medication reminders
+- Family can follow everything remotely, which matters for families living abroad
+
+e. Android Auto / Apple CarPlay
+- Notify and call if there's an accident
+- Notify and call if the driver is in danger (SOS from the car screen)
+- (added) Apple CarPlay, if iOS is in scope
+
+3. Platforms
+
+- Mobile app (Android & iOS)
+- Android Auto / CarPlay
+- Web app for families
+- Admin dashboard: users, incidents, devices, SMS logs, stats
+- Informative website: landing page, pricing, privacy policy (both app stores require one)
+
+4. Hardware
+
+- Bracelet: SOS button, fall detection, vibration. Decision needed: connect through the phone over Bluetooth (cheap, but needs the phone nearby) or its own SIM (works alone, but costs more plus a monthly fee).
+- Car plug (OBD-II or 12V): crash detection, speed, GPS. Same decision: Bluetooth to the phone, or its own SIM.
+
+5. Technical limits to state upfront (added; investors will ask)
+
+- iOS cannot place a phone call automatically. Android can. On iPhone, Sanad sends SMS and push alerts and shows a one-tap call button.
+- Calling 140 automatically needs an agreement with the Lebanese Red Cross. Otherwise every false alarm reaches them. Plan: alert contacts first, then 140 if the incident is confirmed or nobody responds, and later integrate directly with Red Cross dispatch.
+- Android Auto only accepts certain app categories, so the in-car feature may have to be built as messaging or calling.
+- Battery use from background location is managed by adaptive tracking.
+
+6. Privacy and trust (added)
+
+- Tracking only with consent, using parental consent for minors
+- Lebanese data protection law (81/2018); where the data is hosted
+- Data encrypted, retention policy, delete-my-account
+
+7. Business model (added; a proposal needs it)
+
+- Free tier (SOS plus a few contacts), paid Family / Premium subscription
+- Hardware sold as one-off purchases, or as a bundle with the subscription
+- B2B: insurance companies (fewer claims, driver scoring), fleets, schools, elderly-care homes, employers
+- Partnership with the Lebanese Red Cross (credibility, plus possible NGO/donor funding)
+
+8. Costs (expanded)
+
+┌───────────────────────────────────┬─────────────────────────────────────────────────────────────────────────────────────┐
+│               Item                │                                        Notes                                        │
+├───────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────┤
+│ Hardware prototype                │ Bracelet + car plug: design, PCB, casing, small batch                               │
+├───────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────┤
+│ Hardware certification (added)    │ CE, plus TRA type approval in Lebanon for anything with radio or SIM                │
+├───────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────┤
+│ Device SIM/data plans (added)     │ Monthly per device, if the devices have their own connectivity                      │
+├───────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────┤
+│ Cloud                             │ Servers, database, maps, backups                                                    │
+├───────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────┤
+│ SMS                               │ Per message: OTP codes plus alerts. Big in Lebanon because of the offline fallback  │
+├───────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────┤
+│ Voice calls (added)               │ If automatic calls to contacts are made by the platform rather than the phone       │
+├───────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────┤
+│ Play Store                        │ $25 one-time                                                                        │
+├───────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────┤
+│ Apple App Store (added)           │ $99 / year                                                                          │
+├───────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────┤
+│ Development & maintenance (added) │ Team, QA, support                                                                   │
+├───────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────┤
+│ Legal (added)                     │ Privacy policy, terms, liability (a safety product can be blamed if an alert fails) │
+├───────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────┤
+│ Marketing & launch (added)        │ Website, social media, partnerships                                                 │
+└───────────────────────────────────┴─────────────────────────────────────────────────────────────────────────────────────┘
+
+9. Roadmap and current status (added)
+
+- Phase 1 (done): login, family groups, emergency contacts, live location, safe zones, SOS with escalation, SMS alerts, web dashboard, device simulator, Android APK
+- Phase 2: on-phone crash and fall detection, push notifications, red zones, speed alerts, bracelet and car-plug prototypes
+- Phase 3: check-ins, medication reminders, iOS, Android Auto / CarPlay, Red Cross integration, launch
+
+10. Competition and what sets Sanad apart (added)
+
+- Life360, Apple and Google crash detection, Apple Watch fall detection: all built for other markets, mostly expensive, and dependent on data
+- Sanad: made for Lebanon, Arabic-first, SMS fallback, affordable hardware, connected to 140, and one app covering drivers, kids and elderly people
+
+Suggested slide order
+
+Problem → Solution → Users → Features (one slide per user type) → How it works (accident flow diagram) → Platforms & hardware → Demo / current status → Business model → Costs → Roadmap → Ask (funding or partnership).
+
+One thing to confirm: did "send notification if user is passed" mean passed out (unresponsive)? I assumed so above.
+
+If you want, I can turn this into a slide deck or a proposal document.
+
+
+Project Planning 
+
+Module 1 : Individual
+module 2: Car Accidents
+Module 3: Family 
+Module 4: Elderly 
+
+Car Accidents: 
+OBD2 or Mobile Motion or Car Adapter --> Detects accident --> Notification appear for 30 sec --> If not okay call contacts with share location 
+How to detect: 
+- Phone crashes 
+- get data from the obd2 
+
+
+Personal assistant: 
+User face a risk --> holds bracelet for 3seconds --> send notification and live location to contacts 
+
+Elderly:
+Get live data through a bracelet and analyze --> if something unusual --> Notification appear for 30 sec --> If not okay call contacts with share location 
+
+Family:
+Kids holds bracelet and save offline data 
+Parents monitor kids, set zones and car speed 
+
+Hardware:
+Bracelets
+OBD2
+Plug
+
+Software: 
+Play store
+SMS
+hosting 

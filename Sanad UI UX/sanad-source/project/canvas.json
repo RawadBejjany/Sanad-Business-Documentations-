@@ -1,0 +1,1524 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-26T11:20:17Z"
+ },
+ "title": "Sanad — personal-safety app (EN + AR)",
+ "launch": {
+  "view": "canvas",
+  "page": "screens"
+ },
+ "pages": [
+  {
+   "id": "screens",
+   "name": "Screens · light"
+  },
+  {
+   "id": "dark",
+   "name": "Dark mode"
+  },
+  {
+   "id": "arabic",
+   "name": "Arabic · RTL"
+  },
+  {
+   "id": "components",
+   "name": "Components"
+  },
+  {
+   "id": "o1-screens",
+   "name": "Option 1 · Screens"
+  },
+  {
+   "id": "o1-dark",
+   "name": "Option 1 · Dark mode"
+  },
+  {
+   "id": "o1-arabic",
+   "name": "Option 1 · Arabic · RTL"
+  },
+  {
+   "id": "o1-components",
+   "name": "Option 1 · Components"
+  },
+  {
+   "id": "pic-screens",
+   "name": "Picture · Screens"
+  },
+  {
+   "id": "pic-dark",
+   "name": "Picture · Dark mode"
+  },
+  {
+   "id": "pic-arabic",
+   "name": "Picture · Arabic · RTL"
+  },
+  {
+   "id": "pic-components",
+   "name": "Picture · Components"
+  }
+ ],
+ "boards": {
+  "01a-Language.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1a · Language",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "01b-Phone.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1b · Phone number",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "01c-Code.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1c · SMS code",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "01d-Profile.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1d · Name and photo",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "01e-Medical.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1e · Medical info",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "01f-Contact.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1f · Emergency contact",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "01g-Location.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1g · Permission: location",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "01h-Notifications.dc.html": {
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1h · Permission: notifications",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "01i-Motion.dc.html": {
+   "x": 3760,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1i · Permission: motion",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "Main.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "2 · Home (family map)",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "03-Member.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "3 · Member detail",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "04a-Family.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "4a · Family management",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "04b-Invite.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "4b · Invite",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "04c-Sharing.dc.html": {
+   "x": 1880,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "4c · Who can see my location",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "05a-Zones.dc.html": {
+   "x": 2350,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "5a · Safe zones",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "05b-Zone-Editor.dc.html": {
+   "x": 2820,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "5b · Zone editor",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "06-Drive.dc.html": {
+   "x": 0,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "6 · Drive mode",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "07a-SOS.dc.html": {
+   "x": 470,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "7a · SOS, idle (press and hold)",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "07b-SOS-Filling.dc.html": {
+   "x": 940,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "7b · SOS, filling",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "07c-SOS-Sent.dc.html": {
+   "x": 1410,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "7c · SOS, triggered",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "08-Countdown.dc.html": {
+   "x": 1880,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "8 · Countdown",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "09-Emergency-Self.dc.html": {
+   "x": 2350,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "9 · Active emergency (you)",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "10-Emergency-Family.dc.html": {
+   "x": 2820,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "10 · Active emergency (family)",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "11-Alerts.dc.html": {
+   "x": 0,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "11 · Alerts history",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "12a-Contacts.dc.html": {
+   "x": 470,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "12a · Emergency contacts",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "12b-Contact-Edit.dc.html": {
+   "x": 940,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "12b · Edit contact",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "13a-Devices.dc.html": {
+   "x": 1410,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "13a · Devices",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "13b-Pair.dc.html": {
+   "x": 1880,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "13b · Pair a device",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "14-Me.dc.html": {
+   "x": 2350,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "14 · Me",
+   "page": "screens",
+   "is_interactive": true
+  },
+  "Dark-Home.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Home (family map) · dark",
+   "page": "dark"
+  },
+  "Dark-Drive.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Drive mode · dark",
+   "page": "dark",
+   "is_interactive": true
+  },
+  "Dark-SOS.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "SOS, idle · dark",
+   "page": "dark"
+  },
+  "Dark-Emergency-Self.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Active emergency (you) · dark",
+   "page": "dark"
+  },
+  "Dark-Emergency-Family.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Active emergency (family) · dark",
+   "page": "dark"
+  },
+  "Dark-Alerts.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Alerts history · dark",
+   "page": "dark"
+  },
+  "AR-Phone.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Phone number · Arabic",
+   "page": "arabic"
+  },
+  "AR-Home.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Home (family map) · Arabic",
+   "page": "arabic"
+  },
+  "AR-Member.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Member detail · Arabic",
+   "page": "arabic"
+  },
+  "AR-SOS.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "SOS, idle · Arabic",
+   "page": "arabic"
+  },
+  "AR-Countdown.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Countdown · Arabic",
+   "page": "arabic"
+  },
+  "AR-Emergency-Family.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Active emergency (family) · Arabic",
+   "page": "arabic"
+  },
+  "AR-Dark-Home.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Home (family map) · Arabic · dark",
+   "page": "arabic"
+  },
+  "AR-Dark-Emergency-Family.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Active emergency (family) · Arabic · dark",
+   "page": "arabic"
+  },
+  "Components.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1720,
+   "title": "Component sheet",
+   "page": "components"
+  },
+  "Wordmark.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 200,
+   "h": 64,
+   "title": "App name: rename it here",
+   "page": "components"
+  },
+  "P1-Language.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1a · Language",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Phone.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1b · Phone number",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Code.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1c · SMS code",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Profile.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1d · Name and photo",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Medical.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1e · Medical info",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Contact.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1f · Emergency contact",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Location.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1g · Permission: location",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Notifications.dc.html": {
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1h · Permission: notifications",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Motion.dc.html": {
+   "x": 3760,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1i · Permission: motion",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Home.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "2 · Home (family map)",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Member.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "3 · Member detail",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Family.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "4a · Family management",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Invite.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "4b · Invite",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Sharing.dc.html": {
+   "x": 1880,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "4c · Who can see my location",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Zones.dc.html": {
+   "x": 2350,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "5a · Safe zones",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Zone-Editor.dc.html": {
+   "x": 2820,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "5b · Zone editor",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Drive.dc.html": {
+   "x": 0,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "6 · Drive mode",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-SOS.dc.html": {
+   "x": 470,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "7a · SOS, idle (press and hold)",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-SOS-Filling.dc.html": {
+   "x": 940,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "7b · SOS, filling",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-SOS-Sent.dc.html": {
+   "x": 1410,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "7c · SOS, triggered",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Countdown.dc.html": {
+   "x": 1880,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "8 · Countdown",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Emergency-Self.dc.html": {
+   "x": 2350,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "9 · Active emergency (you)",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Emergency-Family.dc.html": {
+   "x": 2820,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "10 · Active emergency (family)",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Alerts.dc.html": {
+   "x": 0,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "11 · Alerts history",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Contacts.dc.html": {
+   "x": 470,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "12a · Emergency contacts",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Contact-Edit.dc.html": {
+   "x": 940,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "12b · Edit contact",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Devices.dc.html": {
+   "x": 1410,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "13a · Devices",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Pair.dc.html": {
+   "x": 1880,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "13b · Pair a device",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Me.dc.html": {
+   "x": 2350,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "14 · Me",
+   "page": "o1-screens",
+   "is_interactive": true
+  },
+  "P1-Dark-Home.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Home (family map) · dark",
+   "page": "o1-dark"
+  },
+  "P1-Dark-Drive.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Drive mode · dark",
+   "page": "o1-dark",
+   "is_interactive": true
+  },
+  "P1-Dark-SOS.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "SOS, idle · dark",
+   "page": "o1-dark"
+  },
+  "P1-Dark-Emergency-Self.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Active emergency (you) · dark",
+   "page": "o1-dark"
+  },
+  "P1-Dark-Emergency-Family.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Active emergency (family) · dark",
+   "page": "o1-dark"
+  },
+  "P1-Dark-Alerts.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Alerts history · dark",
+   "page": "o1-dark"
+  },
+  "P1-AR-Phone.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Phone number · Arabic",
+   "page": "o1-arabic"
+  },
+  "P1-AR-Home.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Home (family map) · Arabic",
+   "page": "o1-arabic"
+  },
+  "P1-AR-Member.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Member detail · Arabic",
+   "page": "o1-arabic"
+  },
+  "P1-AR-SOS.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "SOS, idle · Arabic",
+   "page": "o1-arabic"
+  },
+  "P1-AR-Countdown.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Countdown · Arabic",
+   "page": "o1-arabic"
+  },
+  "P1-AR-Emergency-Family.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Active emergency (family) · Arabic",
+   "page": "o1-arabic"
+  },
+  "P1-AR-Dark-Home.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Home (family map) · Arabic · dark",
+   "page": "o1-arabic"
+  },
+  "P1-AR-Dark-Emergency-Family.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Active emergency (family) · Arabic · dark",
+   "page": "o1-arabic"
+  },
+  "P1-Components.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1720,
+   "title": "Component sheet · Option 1",
+   "page": "o1-components"
+  },
+  "Pic-Language.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1a · Language",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Phone.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1b · Phone number",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Code.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1c · SMS code",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Profile.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1d · Name and photo",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Medical.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1e · Medical info",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Contact.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1f · Emergency contact",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Location.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1g · Permission: location",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Notifications.dc.html": {
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1h · Permission: notifications",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Motion.dc.html": {
+   "x": 3760,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1i · Permission: motion",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Home.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "2 · Home (family map)",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Member.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "3 · Member detail",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Family.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "4a · Family management",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Invite.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "4b · Invite",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Sharing.dc.html": {
+   "x": 1880,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "4c · Who can see my location",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Zones.dc.html": {
+   "x": 2350,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "5a · Safe zones",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Zone-Editor.dc.html": {
+   "x": 2820,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "5b · Zone editor",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Drive.dc.html": {
+   "x": 0,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "6 · Drive mode",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-SOS.dc.html": {
+   "x": 470,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "7a · SOS, idle (press and hold)",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-SOS-Filling.dc.html": {
+   "x": 940,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "7b · SOS, filling",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-SOS-Sent.dc.html": {
+   "x": 1410,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "7c · SOS, triggered",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Countdown.dc.html": {
+   "x": 1880,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "8 · Countdown",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Emergency-Self.dc.html": {
+   "x": 2350,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "9 · Active emergency (you)",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Emergency-Family.dc.html": {
+   "x": 2820,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "10 · Active emergency (family)",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Alerts.dc.html": {
+   "x": 0,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "11 · Alerts history",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Contacts.dc.html": {
+   "x": 470,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "12a · Emergency contacts",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Contact-Edit.dc.html": {
+   "x": 940,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "12b · Edit contact",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Devices.dc.html": {
+   "x": 1410,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "13a · Devices",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Pair.dc.html": {
+   "x": 1880,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "13b · Pair a device",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Me.dc.html": {
+   "x": 2350,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "14 · Me",
+   "page": "pic-screens",
+   "is_interactive": true
+  },
+  "Pic-Dark-Home.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Home (family map) · dark",
+   "page": "pic-dark"
+  },
+  "Pic-Dark-Drive.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Drive mode · dark",
+   "page": "pic-dark",
+   "is_interactive": true
+  },
+  "Pic-Dark-SOS.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "SOS, idle · dark",
+   "page": "pic-dark"
+  },
+  "Pic-Dark-Emergency-Self.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Active emergency (you) · dark",
+   "page": "pic-dark"
+  },
+  "Pic-Dark-Emergency-Family.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Active emergency (family) · dark",
+   "page": "pic-dark"
+  },
+  "Pic-Dark-Alerts.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Alerts history · dark",
+   "page": "pic-dark"
+  },
+  "Pic-AR-Phone.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Phone number · Arabic",
+   "page": "pic-arabic"
+  },
+  "Pic-AR-Home.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Home (family map) · Arabic",
+   "page": "pic-arabic"
+  },
+  "Pic-AR-Member.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Member detail · Arabic",
+   "page": "pic-arabic"
+  },
+  "Pic-AR-SOS.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "SOS, idle · Arabic",
+   "page": "pic-arabic"
+  },
+  "Pic-AR-Countdown.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Countdown · Arabic",
+   "page": "pic-arabic"
+  },
+  "Pic-AR-Emergency-Family.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Active emergency (family) · Arabic",
+   "page": "pic-arabic"
+  },
+  "Pic-AR-Dark-Home.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Home (family map) · Arabic · dark",
+   "page": "pic-arabic"
+  },
+  "Pic-AR-Dark-Emergency-Family.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Active emergency (family) · Arabic · dark",
+   "page": "pic-arabic"
+  },
+  "Pic-Components.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1720,
+   "title": "Component sheet · picture palette",
+   "page": "pic-components"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "01a-Language.dc.html",
+  "01b-Phone.dc.html",
+  "01c-Code.dc.html",
+  "01d-Profile.dc.html",
+  "01e-Medical.dc.html",
+  "01f-Contact.dc.html",
+  "01g-Location.dc.html",
+  "01h-Notifications.dc.html",
+  "01i-Motion.dc.html",
+  "03-Member.dc.html",
+  "04a-Family.dc.html",
+  "04b-Invite.dc.html",
+  "04c-Sharing.dc.html",
+  "05a-Zones.dc.html",
+  "05b-Zone-Editor.dc.html",
+  "06-Drive.dc.html",
+  "07a-SOS.dc.html",
+  "07b-SOS-Filling.dc.html",
+  "07c-SOS-Sent.dc.html",
+  "08-Countdown.dc.html",
+  "09-Emergency-Self.dc.html",
+  "10-Emergency-Family.dc.html",
+  "11-Alerts.dc.html",
+  "12a-Contacts.dc.html",
+  "12b-Contact-Edit.dc.html",
+  "13a-Devices.dc.html",
+  "13b-Pair.dc.html",
+  "14-Me.dc.html",
+  "Dark-Home.dc.html",
+  "Dark-Drive.dc.html",
+  "Dark-SOS.dc.html",
+  "Dark-Emergency-Self.dc.html",
+  "Dark-Emergency-Family.dc.html",
+  "Dark-Alerts.dc.html",
+  "AR-Phone.dc.html",
+  "AR-Home.dc.html",
+  "AR-Member.dc.html",
+  "AR-SOS.dc.html",
+  "AR-Countdown.dc.html",
+  "AR-Emergency-Family.dc.html",
+  "AR-Dark-Home.dc.html",
+  "AR-Dark-Emergency-Family.dc.html",
+  "Components.dc.html",
+  "Wordmark.dc.html",
+  "P1-Language.dc.html",
+  "P1-Phone.dc.html",
+  "P1-Code.dc.html",
+  "P1-Profile.dc.html",
+  "P1-Medical.dc.html",
+  "P1-Contact.dc.html",
+  "P1-Location.dc.html",
+  "P1-Notifications.dc.html",
+  "P1-Motion.dc.html",
+  "P1-Home.dc.html",
+  "P1-Member.dc.html",
+  "P1-Family.dc.html",
+  "P1-Invite.dc.html",
+  "P1-Sharing.dc.html",
+  "P1-Zones.dc.html",
+  "P1-Zone-Editor.dc.html",
+  "P1-Drive.dc.html",
+  "P1-SOS.dc.html",
+  "P1-SOS-Filling.dc.html",
+  "P1-SOS-Sent.dc.html",
+  "P1-Countdown.dc.html",
+  "P1-Emergency-Self.dc.html",
+  "P1-Emergency-Family.dc.html",
+  "P1-Alerts.dc.html",
+  "P1-Contacts.dc.html",
+  "P1-Contact-Edit.dc.html",
+  "P1-Devices.dc.html",
+  "P1-Pair.dc.html",
+  "P1-Me.dc.html",
+  "P1-Dark-Home.dc.html",
+  "P1-Dark-Drive.dc.html",
+  "P1-Dark-SOS.dc.html",
+  "P1-Dark-Emergency-Self.dc.html",
+  "P1-Dark-Emergency-Family.dc.html",
+  "P1-Dark-Alerts.dc.html",
+  "P1-AR-Phone.dc.html",
+  "P1-AR-Home.dc.html",
+  "P1-AR-Member.dc.html",
+  "P1-AR-SOS.dc.html",
+  "P1-AR-Countdown.dc.html",
+  "P1-AR-Emergency-Family.dc.html",
+  "P1-AR-Dark-Home.dc.html",
+  "P1-AR-Dark-Emergency-Family.dc.html",
+  "P1-Components.dc.html",
+  "Pic-Language.dc.html",
+  "Pic-Phone.dc.html",
+  "Pic-Code.dc.html",
+  "Pic-Profile.dc.html",
+  "Pic-Medical.dc.html",
+  "Pic-Contact.dc.html",
+  "Pic-Location.dc.html",
+  "Pic-Notifications.dc.html",
+  "Pic-Motion.dc.html",
+  "Pic-Home.dc.html",
+  "Pic-Member.dc.html",
+  "Pic-Family.dc.html",
+  "Pic-Invite.dc.html",
+  "Pic-Sharing.dc.html",
+  "Pic-Zones.dc.html",
+  "Pic-Zone-Editor.dc.html",
+  "Pic-Drive.dc.html",
+  "Pic-SOS.dc.html",
+  "Pic-SOS-Filling.dc.html",
+  "Pic-SOS-Sent.dc.html",
+  "Pic-Countdown.dc.html",
+  "Pic-Emergency-Self.dc.html",
+  "Pic-Emergency-Family.dc.html",
+  "Pic-Alerts.dc.html",
+  "Pic-Contacts.dc.html",
+  "Pic-Contact-Edit.dc.html",
+  "Pic-Devices.dc.html",
+  "Pic-Pair.dc.html",
+  "Pic-Me.dc.html",
+  "Pic-Dark-Home.dc.html",
+  "Pic-Dark-Drive.dc.html",
+  "Pic-Dark-SOS.dc.html",
+  "Pic-Dark-Emergency-Self.dc.html",
+  "Pic-Dark-Emergency-Family.dc.html",
+  "Pic-Dark-Alerts.dc.html",
+  "Pic-AR-Phone.dc.html",
+  "Pic-AR-Home.dc.html",
+  "Pic-AR-Member.dc.html",
+  "Pic-AR-SOS.dc.html",
+  "Pic-AR-Countdown.dc.html",
+  "Pic-AR-Emergency-Family.dc.html",
+  "Pic-AR-Dark-Home.dc.html",
+  "Pic-AR-Dark-Emergency-Family.dc.html",
+  "Pic-Components.dc.html"
+ ],
+ "notes": {
+  "row0": {
+   "x": 0,
+   "y": -260,
+   "text": "Onboarding",
+   "kind": "title1",
+   "maxW": 4150,
+   "page": "screens"
+  },
+  "row1": {
+   "x": 0,
+   "y": 940,
+   "text": "Family and safe zones",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "screens"
+  },
+  "row2": {
+   "x": 0,
+   "y": 2140,
+   "text": "Protection and emergency",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "screens"
+  },
+  "row3": {
+   "x": 0,
+   "y": 3340,
+   "text": "History, contacts, devices, settings",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "screens"
+  },
+  "row4": {
+   "x": 0,
+   "y": -260,
+   "text": "Dark mode: key screens",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "dark"
+  },
+  "row5": {
+   "x": 0,
+   "y": -260,
+   "text": "Arabic, right to left: key screens",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "arabic"
+  },
+  "row6": {
+   "x": 0,
+   "y": 940,
+   "text": "Arabic in dark mode",
+   "kind": "title1",
+   "maxW": 860,
+   "page": "arabic"
+  },
+  "row7": {
+   "x": 0,
+   "y": -260,
+   "text": "Option 1 · Onboarding",
+   "kind": "title1",
+   "maxW": 4150,
+   "page": "o1-screens"
+  },
+  "row8": {
+   "x": 0,
+   "y": 940,
+   "text": "Option 1 · Family and safe zones",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "o1-screens"
+  },
+  "row9": {
+   "x": 0,
+   "y": 2140,
+   "text": "Option 1 · Protection and emergency",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "o1-screens"
+  },
+  "row10": {
+   "x": 0,
+   "y": 3340,
+   "text": "Option 1 · History, contacts, devices, settings",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "o1-screens"
+  },
+  "row11": {
+   "x": 0,
+   "y": -260,
+   "text": "Option 1 · Dark mode: key screens",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "o1-dark"
+  },
+  "row12": {
+   "x": 0,
+   "y": -260,
+   "text": "Option 1 · Arabic, right to left: key screens",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "o1-arabic"
+  },
+  "row13": {
+   "x": 0,
+   "y": 940,
+   "text": "Option 1 · Arabic in dark mode",
+   "kind": "title1",
+   "maxW": 860,
+   "page": "o1-arabic"
+  },
+  "row14": {
+   "x": 0,
+   "y": -260,
+   "text": "Picture palette · Onboarding",
+   "kind": "title1",
+   "maxW": 4150,
+   "page": "pic-screens"
+  },
+  "row15": {
+   "x": 0,
+   "y": 940,
+   "text": "Picture palette · Family and safe zones",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "pic-screens"
+  },
+  "row16": {
+   "x": 0,
+   "y": 2140,
+   "text": "Picture palette · Protection and emergency",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "pic-screens"
+  },
+  "row17": {
+   "x": 0,
+   "y": 3340,
+   "text": "Picture palette · History, contacts, devices, settings",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "pic-screens"
+  },
+  "row18": {
+   "x": 0,
+   "y": -260,
+   "text": "Picture palette · Dark mode: key screens",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "pic-dark"
+  },
+  "row19": {
+   "x": 0,
+   "y": -260,
+   "text": "Picture palette · Arabic, right to left: key screens",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "pic-arabic"
+  },
+  "row20": {
+   "x": 0,
+   "y": 940,
+   "text": "Picture palette · Arabic in dark mode",
+   "kind": "title1",
+   "maxW": 860,
+   "page": "pic-arabic"
+  }
+ },
+ "designSystems": []
+}

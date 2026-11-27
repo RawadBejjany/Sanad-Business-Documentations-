@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Member detail</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+button,input,select{font:inherit;color:inherit;margin:0}
+button{cursor:pointer}
+h1,h2,h3,p{margin:0}
+.mono{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;direction:ltr;unicode-bidi:isolate}
+@keyframes sn-pulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(2.6);opacity:0}}
+</style>
+</helmet>
+<div dir="ltr" lang="en" style="width:390px;height:844px;position:relative;overflow:hidden;display:flex;flex-direction:column;background:#F4F7FA;color:#18243A;font-family:'IBM Plex Sans','IBM Plex Sans Arabic',system-ui,sans-serif;font-size:15px;line-height:20px;-webkit-font-smoothing:antialiased">
+<div style="position:relative;height:236px;flex:none;overflow:hidden;border-bottom:1px solid #DAE1EA">
+<svg width="390" height="236" viewBox="95 132 390 236" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map of Beirut" style="position:absolute;left:0;top:0;display:block"><rect x="-200" y="-200" width="800" height="1100" fill="#E7ECF2"/><path d="M-200-200H600V52C520 44 430 62 390 58C352 50 330 74 296 70C262 66 246 40 208 46C168 52 150 84 112 88C78 92 60 120 46 160C34 196 30 250 0 262C-60 280-120 300-200 310Z" fill="#D0DEEB"/><path d="M262 318l44-14 12 40-40 16z" fill="#DCE9E1"/><rect x="138" y="196" width="26" height="20" rx="3" fill="#DCE9E1"/><g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="2.5" d="M100 120 130 318M150 104 176 300M262 70 270 276M322 96 316 258M40 388 200 362M252 330 262 440M300 292 330 420M120 330 130 462M62 250 200 262M240 200 400 178M90 400 100 470M330 180 400 150M344 250 360 420M176 300 150 470"/><path stroke-width="6" d="M600 96C350 80 326 100 296 96C262 92 244 68 210 74C176 80 156 108 120 114C92 119 78 140 66 172C54 206 50 262 28 300C14 324-40 340-200 352M-200 334C60 318 120 322 180 300C240 278 300 262 600 236M214 76C220 150 208 230 222 300C232 350 226 440 236 900M222 300C280 330 330 380 600 470M-200 480C90 452 170 462 236 440"/></g><text x="52" y="214" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0.6" fill="#5A667D">HAMRA</text><text x="322" y="312" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0.6" fill="#5A667D">ACHRAFIEH</text><text x="64" y="372" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0.6" fill="#5A667D">VERDUN</text><text x="292" y="404" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0.6" fill="#5A667D">BADARO</text><text x="336" y="130" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0.6" fill="#5A667D">MAR MIKHAEL</text><text x="196" y="150" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0.6" fill="#5A667D">DOWNTOWN</text></svg>
+<div aria-hidden="true" style="position:absolute;left:151px;top:74px;width:88px;height:88px;border-radius:50%;background:rgba(0,168,150,0.16);border:1.5px dashed #00796B"></div><span style="position:absolute;left:195px;top:64px;transform:translate(-50%,-50%);padding:1px 6px;border-radius:4px;background:#FFFFFF;border:1px solid #DAE1EA;white-space:nowrap;font-size:12px;line-height:16px;font-weight:500;color:#00695C;">Home</span>
+<a href="#" aria-label="Georges Haddad" style="position:absolute;left:175px;top:98px;width:40px;height:40px;border-radius:50%;border:3px solid #00A896;background:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:15px;line-height:1;font-weight:600;color:#18243A;box-shadow:0 2px 10px rgba(24,36,58,0.16)">G</a>
+<a href="P1-Home.dc.html" aria-label="Back" style="position:absolute;top:52px;inset-inline-start:12px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:#FFFFFF;border:1px solid #DAE1EA;box-shadow:0 2px 10px rgba(24,36,58,0.16)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#18243A;flex:none;display:block"><path d="M20.25 12H3.75M10.5 5.25 3.75 12l6.75 6.75"/></svg></a>
+</div>
+<div style="flex:1;min-height:0;display:flex;flex-direction:column;padding:16px 20px 0">
+<h1 style="font-size:24px;line-height:30px;font-weight:600;color:#18243A;">Georges Haddad</h1>
+<div style="display:flex;align-items:center;gap:6px;font-size:13px;line-height:18px;font-weight:400;color:#465168;margin-top:4px;"><span aria-hidden="true" style="width:8px;height:8px;flex:none;border-radius:50%;background:#00A896"></span><span>At Home · updated <span class="mono">2 min</span> ago</span></div>
+<div style="display:flex;gap:8px;margin-top:16px"><button type="button" style="height:52px;flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;padding:0 16px;font-size:17px;line-height:24px;font-weight:500;background:#1565C0;color:#FFFFFF;border:1px solid #1565C0;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#FFFFFF;flex:none;display:block"><path d="M14.6 14.1a.75.75 0 0 1 .7-.07l4.4 1.98a.75.75 0 0 1 .45.78 4.5 4.5 0 0 1-4.46 3.96A12.75 12.75 0 0 1 3 8a4.5 4.5 0 0 1 3.92-4.46.75.75 0 0 1 .78.45l1.98 4.42a.75.75 0 0 1-.06.7L7.6 11.5a.75.75 0 0 0-.05.74 9.1 9.1 0 0 0 4.2 4.18.75.75 0 0 0 .74-.06z"/></svg><span>Call</span></button><button type="button" style="height:52px;flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;padding:0 16px;font-size:17px;line-height:24px;font-weight:500;background:#FFFFFF;color:#18243A;border:1px solid #C2CBD8;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#18243A;flex:none;display:block"><path d="M3.6 10.2 19.7 4a.3.3 0 0 1 .38.38L13.9 20.4a.3.3 0 0 1-.56.01L10.6 13.4 3.6 10.76a.3.3 0 0 1 0-.56z"/></svg><span>Directions</span></button></div>
+<div style="margin-top:16px">
+<div style="display:flex;align-items:baseline;gap:12px;padding:11px 0;border-top:1px solid #DAE1EA"><span style="width:104px;flex:none;font-size:13px;line-height:18px;font-weight:400;color:#465168;">Location</span><span style="flex:1;min-width:0;font-size:15px;line-height:20px;font-weight:400;color:#18243A;">Rue Sursock, Achrafieh<span class="mono" style="display:block;font-size:12px;line-height:16px;font-weight:400;color:#5E6A82;">33.8934, 35.5160</span></span></div>
+<div style="display:flex;align-items:baseline;gap:12px;padding:11px 0;border-top:1px solid #DAE1EA"><span style="width:104px;flex:none;font-size:13px;line-height:18px;font-weight:400;color:#465168;">Last update</span><span style="flex:1;min-width:0;font-size:15px;line-height:20px;font-weight:400;color:#18243A;"><span class="mono">14:02</span> · <span class="mono">2 min</span> ago</span></div>
+<div style="display:flex;align-items:baseline;gap:12px;padding:11px 0;border-top:1px solid #DAE1EA"><span style="width:104px;flex:none;font-size:13px;line-height:18px;font-weight:400;color:#465168;">Battery</span><span style="flex:1;min-width:0;font-size:15px;line-height:20px;font-weight:400;color:#18243A;"><span class="mono">64%</span> · not charging</span></div>
+<div style="display:flex;align-items:baseline;gap:12px;padding:11px 0;border-top:1px solid #DAE1EA"><span style="width:104px;flex:none;font-size:13px;line-height:18px;font-weight:400;color:#465168;">Current zone</span><span style="flex:1;min-width:0;font-size:15px;line-height:20px;font-weight:400;color:#18243A;">Home · since <span class="mono">11:42</span></span></div>
+</div>
+<h2 style="margin-top:16px;padding-bottom:8px;font-size:13px;line-height:18px;font-weight:600;color:#465168;">Recent zone activity</h2>
+<div style="display:flex;align-items:center;gap:10px;height:40px;border-top:1px solid #DAE1EA"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#465168;flex:none;display:block"><path d="M13.5 3.75h6v16.5h-6M3 12h10.5M9.75 8.25 13.5 12l-3.75 3.75"/></svg><span style="flex:1;font-size:15px;line-height:20px;font-weight:400;color:#18243A;">Entered Home</span><span style="font-size:13px;line-height:18px;font-weight:400;color:#5E6A82;">Today <span class="mono">11:42</span></span></div>
+<div style="display:flex;align-items:center;gap:10px;height:40px;border-top:1px solid #DAE1EA"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#465168;flex:none;display:block"><path d="M10.5 3.75h-6v16.5h6M10.5 12H21M17.25 8.25 21 12l-3.75 3.75"/></svg><span style="flex:1;font-size:15px;line-height:20px;font-weight:400;color:#18243A;">Left Home</span><span style="font-size:13px;line-height:18px;font-weight:400;color:#5E6A82;">Today <span class="mono">09:15</span></span></div>
+<div style="display:flex;align-items:center;gap:10px;height:40px;border-top:1px solid #DAE1EA"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#465168;flex:none;display:block"><path d="M13.5 3.75h6v16.5h-6M3 12h10.5M9.75 8.25 13.5 12l-3.75 3.75"/></svg><span style="flex:1;font-size:15px;line-height:20px;font-weight:400;color:#18243A;">Entered Home</span><span style="font-size:13px;line-height:18px;font-weight:400;color:#5E6A82;">Wed <span class="mono">18:20</span></span></div>
+<div style="display:flex;align-items:center;gap:10px;height:40px;border-top:1px solid #DAE1EA"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#465168;flex:none;display:block"><path d="M10.5 3.75h-6v16.5h6M10.5 12H21M17.25 8.25 21 12l-3.75 3.75"/></svg><span style="flex:1;font-size:15px;line-height:20px;font-weight:400;color:#18243A;">Left Home</span><span style="font-size:13px;line-height:18px;font-weight:400;color:#5E6A82;">Wed <span class="mono">16:05</span></span></div>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

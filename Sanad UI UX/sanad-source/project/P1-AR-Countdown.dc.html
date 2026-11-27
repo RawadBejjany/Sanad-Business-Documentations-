@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<title>Countdown after a crash (Arabic)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+button,input,select{font:inherit;color:inherit;margin:0}
+button{cursor:pointer}
+h1,h2,h3,p{margin:0}
+.mono{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;direction:ltr;unicode-bidi:isolate}
+@keyframes sn-pulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(2.6);opacity:0}}
+</style>
+</helmet>
+<div dir="rtl" lang="ar" style="width:390px;height:844px;position:relative;overflow:hidden;display:flex;flex-direction:column;background:#E53935;color:#18243A;font-family:'IBM Plex Sans Arabic','IBM Plex Sans',system-ui,sans-serif;font-size:15px;line-height:20px;-webkit-font-smoothing:antialiased"><div style="height:44px;flex:none"></div>
+<div style="flex:1;min-height:0;display:flex;flex-direction:column;padding:28px 20px 24px">
+<h1 style="font-size:24px;line-height:30px;font-weight:600;color:#FFFFFF">تم رصد حادث</h1>
+<p style="margin-top:2px;font-size:24px;line-height:30px;font-weight:400;color:#FFFFFF">سيتم تنبيه عائلتك خلال</p>
+<div class="mono" role="timer" aria-label="تبقّى 30 ثانية" style="margin-top:8px;font-size:120px;line-height:120px;font-weight:500;letter-spacing:-0.02em;color:#FFFFFF;text-align:right">0:30</div>
+<div style="flex:1;min-height:16px"></div>
+<button type="button" style="height:300px;flex:none;border:0;border-radius:8px;background:#FFFFFF;color:#18243A;font-size:44px;line-height:48px;font-weight:600">أنا بخير</button>
+<button type="button" style="height:64px;flex:none;margin-top:12px;border:2px solid #FFFFFF;border-radius:8px;background:transparent;color:#FFFFFF;font-size:24px;line-height:30px;font-weight:500">أحتاج مساعدة الآن</button>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

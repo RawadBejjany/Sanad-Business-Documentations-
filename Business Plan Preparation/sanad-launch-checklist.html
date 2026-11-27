@@ -1,0 +1,351 @@
+<title>Sanad Launch Checklist</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one reading column; sticky progress header; phases in launch order, each a list of checkable rows */
+:root {
+  --bg: #f3f6f5;
+  --surface: #ffffff;
+  --fg: #14211f;
+  --muted: #5b6b68;
+  --line: #d9e2e0;
+  --accent: #0f6b5c;
+  --accent-soft: #dcefea;
+  --done: #2f8a4c;
+  --doc: #7a4fb0;
+  --doc-soft: #efe6fa;
+  --warn: #a86400;
+  --warn-soft: #fbefd9;
+  --f-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1513; --surface: #151f1d; --fg: #e4ecea; --muted: #93a5a1; --line: #263431;
+    --accent: #4cc3a9; --accent-soft: #173a33; --done: #5fc27c; --doc: #b993e6; --doc-soft: #2c2140;
+    --warn: #e8a64a; --warn-soft: #3a2a12;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1513; --surface: #151f1d; --fg: #e4ecea; --muted: #93a5a1; --line: #263431;
+  --accent: #4cc3a9; --accent-soft: #173a33; --done: #5fc27c; --doc: #b993e6; --doc-soft: #2c2140;
+  --warn: #e8a64a; --warn-soft: #3a2a12;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 15px; line-height: 1.5; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 860px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+header.top { padding-block: 32px 8px; }
+.eyebrow { font-family: var(--f-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+h1 { font-family: var(--f-display); font-weight: 700; font-size: clamp(28px, 5vw, 40px); line-height: 1.1; margin: 6px 0 8px; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0; max-width: 62ch; }
+
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+.bar .wrap { padding-block: 12px; display: grid; gap: 10px; }
+.overall { display: flex; align-items: center; gap: 12px; }
+.overall .count { font-family: var(--f-mono); font-variant-numeric: tabular-nums; font-size: 14px; white-space: nowrap; }
+.track { flex: 1; height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.track > i { display: block; height: 100%; width: 0; background: var(--accent); border-radius: 99px; transition: width .3s ease; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font: 500 13px var(--f-body); border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 5px 12px; border-radius: 99px; cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.chip:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sync { font-size: 12px; color: var(--muted); }
+
+.phases-nav { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+.phases-nav a { flex: none; text-decoration: none; color: var(--muted); font-size: 12px; font-family: var(--f-mono); padding: 3px 8px; border-radius: 6px; background: var(--surface); border: 1px solid var(--line); }
+.phases-nav a.complete { color: var(--done); border-color: var(--done); }
+
+main { padding-block: 20px 64px; display: grid; gap: 28px; }
+section.phase { scroll-margin-top: 140px; }
+.phase-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
+.phase-num { font-family: var(--f-mono); font-size: 13px; color: var(--accent); }
+.phase-head h2 { font-family: var(--f-display); font-weight: 700; font-size: 22px; margin: 0; }
+.phase-head .pc { margin-left: auto; font-family: var(--f-mono); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.phase-sub { color: var(--muted); font-size: 14px; margin: 0 0 10px; }
+
+ul.items { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+li.item { border-top: 1px solid var(--line); padding: 12px 14px; display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; }
+li.item:first-child { border-top: 0; }
+li.item[hidden] { display: none !important; }
+.cb { appearance: none; width: 20px; height: 20px; margin: 2px 0 0; border: 2px solid var(--muted); border-radius: 5px; cursor: pointer; display: grid; place-content: center; background: var(--surface); }
+.cb:checked { background: var(--done); border-color: var(--done); }
+.cb:checked::after { content: ""; width: 10px; height: 5px; border-left: 2px solid #fff; border-bottom: 2px solid #fff; transform: translateY(-1px) rotate(-45deg); }
+.cb:disabled { cursor: not-allowed; opacity: .6; }
+.body { min-width: 0; }
+.title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.title-row label { font-weight: 600; cursor: pointer; }
+li.item.is-done .title-row label { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--line); }
+.tag { font-family: var(--f-mono); font-size: 11px; color: var(--doc); background: var(--doc-soft); padding: 1px 7px; border-radius: 4px; white-space: nowrap; }
+.detail { color: var(--muted); font-size: 14px; margin: 2px 0 0; }
+.actions { grid-column: 2; display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
+.note-btn { background: none; border: 0; padding: 2px 0; color: var(--accent); font: 500 13px var(--f-body); cursor: pointer; }
+.prog-btn { background: none; border: 1px dashed var(--muted); color: var(--muted); border-radius: 99px; padding: 1px 10px; font: 500 12px var(--f-body); cursor: pointer; }
+.prog-btn[aria-pressed="true"] { border-style: solid; border-color: var(--warn); color: var(--warn); background: var(--warn-soft); }
+.state { font-family: var(--f-mono); font-size: 11px; color: var(--warn); background: var(--warn-soft); padding: 1px 7px; border-radius: 4px; }
+li.item.is-doing .cb { border-color: var(--warn); }
+.note-wrap { grid-column: 2; }
+textarea.note { width: 100%; min-height: 64px; resize: vertical; font: 14px/1.45 var(--f-body); color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.note-preview { grid-column: 2; font-size: 13px; color: var(--fg); background: var(--accent-soft); border-radius: 6px; padding: 6px 10px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.empty { color: var(--muted); font-size: 14px; padding: 12px 14px; }
+footer { color: var(--muted); font-size: 12px; padding-block: 0 40px; }
+@media (prefers-reduced-motion: reduce) { .track > i { transition: none; } }
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="eyebrow">Sanad · personal safety for Lebanon</div>
+    <h1>Launch checklist</h1>
+    <p class="lede">Every preparation step from idea to growth, in launch order. Tick what's done and keep a short note on each item. Items marked <span class="tag">doc</span> produce one of the key business documents.</p>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="overall">
+      <div class="track" role="progressbar" aria-label="Overall progress" aria-valuemin="0" aria-valuemax="100" id="overall-track"><i id="overall-fill"></i></div>
+      <span class="count" id="overall-count">0 / 0 · 0%</span>
+    </div>
+    <div class="controls">
+      <div class="filters" role="group" aria-label="Filter items">
+        <button class="chip" data-filter="all" aria-pressed="true" id="f-all">All</button>
+        <button class="chip" data-filter="todo" aria-pressed="false" id="f-todo">To do</button>
+        <button class="chip" data-filter="doing" aria-pressed="false" id="f-doing">In progress</button>
+        <button class="chip" data-filter="done" aria-pressed="false" id="f-done">Done</button>
+        <button class="chip" data-filter="doc" aria-pressed="false" id="f-doc">Documents</button>
+      </div>
+      <span class="sync" id="sync">Loading saved progress…</span>
+    </div>
+    <nav class="phases-nav" id="phases-nav" aria-label="Jump to phase"></nav>
+  </div>
+</div>
+
+<main class="wrap" id="main"></main>
+<footer class="wrap" id="foot"></footer>
+
+<script>
+const PHASES = [
+  { id: "research", name: "Research & Validation", sub: "Prove people in Lebanon want this and will pay for it.", items: [
+    { id: "idea", t: "Define the business idea", d: "Problem, solution, mission, vision and value proposition." },
+    { id: "beachhead", t: "Pick the first target segment", d: "Start with one group: individuals and drivers, or families. Elderly care and B2B come later." },
+    { id: "validate", t: "Interview 20–30 people from that segment", d: "Confirm the problem and how they handle emergencies today." },
+    { id: "audience", t: "Map all user types", d: "Drivers, parents, kids, individuals, elderly people, emergency contacts without the app, and admins." },
+    { id: "market", t: "Estimate market size and demand", d: "Lebanese road accident numbers, elderly people living alone, families abroad, phone ownership." },
+    { id: "competitors", t: "Test competitors hands-on", d: "Life360, Apple/Google crash detection, Apple Watch fall detection, UrSafe, bipSOS, OK Alone, and Lebanese GPS/security firms (Easytrack, Khoury Tech, NavLeb, MaliaTrack, ZOD, Polaris).", doc: "Market Research & Competitor Analysis" },
+    { id: "landing", t: "Launch a landing page and pilot waitlist", d: "Explain the idea, test the price, collect sign-ups." }
+  ]},
+  { id: "planning", name: "Business Planning", sub: "Business model, money, legal setup, brand and team.", items: [
+    { id: "model", t: "Choose the revenue model", d: "Individual, Family and Business subscriptions, a 15-day free trial, hardware sales, then B2B deals (insurers, schools, NGOs, security firms). Keep basic SOS free." },
+    { id: "pricing", t: "Validate the price", d: "$4/month is a guess. Decide if it is per person, family or device, and test it with real users." },
+    { id: "canvas", t: "Fill the Business Model Canvas", d: "One page covering segments, value proposition, channels, revenue and costs.", doc: "Business Model Canvas" },
+    { id: "bplan", t: "Write the business plan", d: "Strategy, objectives, operations and growth plan.", doc: "Business Plan" },
+    { id: "initial", t: "Budget the initial investment", d: "Company registration, app development, hardware prototypes, certification, branding, legal." },
+    { id: "opex", t: "Budget monthly operating costs", d: "Cloud, SMS and voice, device SIM plans, App Store $99/yr, team, support, marketing." },
+    { id: "forecast", t: "Build the 3-year financial forecast", d: "Separate registered users from paying users. Conservative, base and optimistic cases, with acquisition cost, lifetime value, runway and break-even.", doc: "Financial Forecast (3 years)" },
+    { id: "funding", t: "Plan the funding", d: "How much you need until break-even, and from where: own money, grants, incubators, investors, NGO or donor funds.", doc: "Pitch Deck" },
+    { id: "legal", t: "Register the company", d: "Legal structure in Lebanon, ownership split, taxes, bank account, accounting." },
+    { id: "trademark", t: "Protect the Sanad name and IP", d: "Trademark, domain, and code ownership if freelancers write code." },
+    { id: "dataprotection", t: "Comply with data protection law", d: "Lebanese Law 81/2018, consent before any tracking, parental consent for kids, where data is hosted." },
+    { id: "liability", t: "Settle liability and insurance", d: "State clearly that Sanad does not replace emergency services. Get legal advice on failed alerts and product liability insurance." },
+    { id: "redcross", t: "Agree with the Lebanese Red Cross (140)", d: "Needed before Sanad calls 140 automatically. Until then, alert contacts first." },
+    { id: "partners", t: "Sign partner and supplier agreements", d: "SMS and voice provider, hardware suppliers, pilot partners such as insurers or schools.", doc: "Partnership Agreements" },
+    { id: "team", t: "Define team and operations", d: "Software engineer, UI/UX designer, QA tester, legal/privacy advisor, hardware specialist, business development." },
+    { id: "brand", t: "Create the brand", d: "Logo, identity, domain, and Instagram, TikTok, LinkedIn and Facebook accounts. Reassuring tone, no fear-based claims." },
+    { id: "risk", t: "Write the risk management plan", d: "Missed alerts, false alarms, privacy breach, hardware delays, running out of cash.", doc: "Risk Management Plan" }
+  ]},
+  { id: "product", name: "Product Planning", sub: "What to build first and how it's built.", items: [
+    { id: "prd", t: "Write product requirements", d: "Modules: Individual SOS, Driver safety, Family safety, Elderly wellbeing. User roles, journeys and acceptance criteria.", doc: "Product Requirements Document (PRD)" },
+    { id: "mvp", t: "Define the MVP scope", d: "Manual SOS with cancel, trusted contacts, location sharing, push alerts with SMS fallback, alert status, check-in timer." },
+    { id: "alertflows", t: "Design the alert flows and failure cases", d: "30-second countdown and cancel, who gets called first, acknowledgement, and what happens with no internet, weak GPS or a dead battery." },
+    { id: "limits", t: "Document platform limits", d: "iPhones can't place calls automatically, Android Auto only allows some app types, background location drains battery." },
+    { id: "uiux", t: "Design the UI/UX", d: "Wireframes, prototype, final design in Arabic (right-to-left) and English." },
+    { id: "arch", t: "Design the technical architecture", d: "Mobile apps, backend, database, push and SMS providers, admin dashboard, security.", doc: "Software Architecture Document" },
+    { id: "devbudget", t: "Estimate the development budget", d: "Development, hosting, SMS, maps, maintenance and third-party services." },
+    { id: "roadmap", t: "Plan the MVP development roadmap", d: "Milestones, sprints and target dates.", doc: "MVP Development Roadmap" },
+    { id: "kpidef", t: "Define success metrics", d: "Alert delivery rate, time to deliver, false alarm rate, activation, retention, paid conversion." },
+    { id: "privacy", t: "Prepare the privacy policy", d: "Location, contacts and medical info collected, retention, delete-my-account.", doc: "Privacy Policy" },
+    { id: "terms", t: "Prepare terms and conditions", d: "Include what Sanad does and does not guarantee.", doc: "Terms & Conditions" }
+  ]},
+  { id: "hardware", name: "Hardware", sub: "Bracelet and car plug. A separate track that starts after the app is validated.", items: [
+    { id: "hwreq", t: "Define bracelet and car plug requirements", d: "SOS button, fall detection, crash detection, battery life, waterproofing." },
+    { id: "hwconnect", t: "Decide Bluetooth vs own SIM", d: "Bluetooth is cheaper but needs the phone nearby. A SIM works alone but costs more each month." },
+    { id: "hwsource", t: "Get supplier quotes", d: "Compare off-the-shelf devices, OEM/ODM manufacturers and custom design." },
+    { id: "hwpoc", t: "Build and test a prototype", d: "Connection reliability, battery, range, alert speed. OBD-II data varies by car." },
+    { id: "hwcert", t: "Get certifications and import approval", d: "CE, TRA type approval in Lebanon for radio or SIM devices, customs." },
+    { id: "hwcost", t: "Calculate unit cost and margin", d: "Landed cost, warranty, replacements, selling price." }
+  ]},
+  { id: "development", name: "Development", sub: "Build the app and everything behind it.", items: [
+    { id: "app", t: "Build the mobile app", d: "Android first, then iOS. Later Android Auto and Apple CarPlay." },
+    { id: "backend", t: "Build the backend and APIs", d: "Accounts, family groups, contacts, alert escalation, subscriptions." },
+    { id: "sms", t: "Connect SMS and voice alerts", d: "SMS fallback when there's no data, delivery receipts, a backup provider." },
+    { id: "detection", t: "Build crash and fall detection", d: "Phone sensors first, then bracelet and car plug. Log confidence and never call it a confirmed crash." },
+    { id: "dashboard", t: "Build the family web app and admin dashboard", d: "Live map, safe and red zones, incidents, devices, SMS logs." },
+    { id: "infra", t: "Set up cloud infrastructure and security", d: "Encryption, backups, admin two-factor login, audit logs." },
+    { id: "analytics", t: "Add analytics and monitoring", d: "Crash reports, alert delivery times, activation and retention events." }
+  ]},
+  { id: "launch", name: "Testing & Launch", sub: "Prove alerts work reliably, then ship.", items: [
+    { id: "testing", t: "Run the test plan", d: "Functional, security and usability tests, simulated incidents, false-alarm tests, battery and background tests on many phones." },
+    { id: "pilot", t: "Run a closed pilot", d: "A small group of real users for about 4 weeks. Launch only when alert reliability and user understanding meet your targets." },
+    { id: "support", t: "Set up customer support", d: "Contact channel, response time, help page in Arabic and English." },
+    { id: "stores", t: "Prepare the store listings", d: "Google Play ($25) and Apple ($99/yr) accounts, screenshots, explaining location-permission use." },
+    { id: "submit", t: "Submit and launch publicly", d: "Store approval, launch campaign, first-week monitoring." }
+  ]},
+  { id: "growth", name: "Marketing & Growth", sub: "Get customers, measure, improve, scale.", items: [
+    { id: "mkt", t: "Write the marketing and sales strategy", d: "Channels, messaging, first 100 users plan, referral program.", doc: "Marketing & Sales Strategy" },
+    { id: "acquire", t: "Run customer acquisition campaigns", d: "Educational videos, influencers, safety awareness campaigns, LinkedIn for partners." },
+    { id: "kpis", t: "Review KPIs regularly", d: "Active users, retention, paid conversion, alert reliability, revenue." },
+    { id: "maintain", t: "Keep the product maintained", d: "Bug fixes, OS updates, monitoring, infrastructure." },
+    { id: "b2b", t: "Expand to B2B (year 3)", d: "Schools, insurers, NGOs, security companies, employers." },
+    { id: "scale", t: "Add later modules and scale", d: "Family, then Elderly, then hardware, then regional markets." }
+  ]}
+];
+
+const ALL = PHASES.flatMap(p => p.items);
+const state = {};          // id -> {done, note}
+let filter = "all";
+let db = null, readOnly = false, usingLocal = false;
+const LS_KEY = "sanad-checklist-v1";
+
+function lsLoad() { try { return JSON.parse(localStorage.getItem(LS_KEY) || "{}"); } catch { return {}; } }
+function lsSave() { try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch {} }
+
+const $ = s => document.querySelector(s);
+const el = (tag, attrs = {}, text) => { const e = document.createElement(tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
+
+function build() {
+  const main = $("#main"), nav = $("#phases-nav");
+  PHASES.forEach((p, i) => {
+    const a = el("a", { href: "#" + p.id, id: "nav-" + p.id }, `${i + 1} ${p.name}`);
+    nav.append(a);
+    const sec = el("section", { class: "phase", id: p.id });
+    const head = el("div", { class: "phase-head" });
+    head.append(el("span", { class: "phase-num" }, `Phase ${i + 1}`), el("h2", {}, p.name), el("span", { class: "pc", id: "pc-" + p.id }));
+    sec.append(head, el("p", { class: "phase-sub" }, p.sub));
+    const ul = el("ul", { class: "items" });
+    p.items.forEach(it => ul.append(buildItem(it)));
+    ul.append(Object.assign(el("li", { class: "empty", id: "empty-" + p.id }, "Nothing here for this filter."), { hidden: true }));
+    sec.append(ul);
+    main.append(sec);
+  });
+  $("#foot").textContent = `${ALL.length} items across ${PHASES.length} phases · ${ALL.filter(i => i.doc).length} key documents`;
+}
+
+function buildItem(it) {
+  const li = el("li", { class: "item", id: "item-" + it.id });
+  const cb = el("input", { type: "checkbox", class: "cb", id: "cb-" + it.id });
+  cb.addEventListener("change", () => save(it.id, cb.checked ? { done: true, doing: false } : { done: false }));
+  const body = el("div", { class: "body" });
+  const row = el("div", { class: "title-row" });
+  row.append(el("label", { for: "cb-" + it.id }, it.t));
+  const st = el("span", { class: "state", id: "st-" + it.id }, "in progress"); st.hidden = true; row.append(st);
+  if (it.doc) { const tg = el("span", { class: "tag", title: "Produces: " + it.doc }, "doc · " + it.doc); row.append(tg); }
+  body.append(row, el("p", { class: "detail" }, it.d));
+  const preview = el("div", { class: "note-preview", id: "np-" + it.id }); preview.hidden = true;
+  const btn = el("button", { class: "note-btn", type: "button", id: "nb-" + it.id }, "Add note");
+  const wrap = el("div", { class: "note-wrap" }); wrap.hidden = true;
+  const ta = el("textarea", { class: "note", id: "note-" + it.id, placeholder: "Links, decisions, who's on it…", "aria-label": "Note for " + it.t });
+  wrap.append(ta);
+  btn.addEventListener("click", () => {
+    const open = wrap.hidden;
+    wrap.hidden = !open; preview.hidden = open || !(state[it.id]?.note);
+    btn.textContent = open ? "Done editing" : (state[it.id]?.note ? "Edit note" : "Add note");
+    if (open) { ta.value = state[it.id]?.note || ""; ta.focus(); }
+  });
+  let timer;
+  ta.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => save(it.id, { note: ta.value.trim() }), 700); });
+  ta.addEventListener("blur", () => { clearTimeout(timer); if ((state[it.id]?.note || "") !== ta.value.trim()) save(it.id, { note: ta.value.trim() }); });
+  const prog = el("button", { class: "prog-btn", type: "button", id: "pb-" + it.id, "aria-pressed": "false" }, "In progress");
+  prog.addEventListener("click", () => { const on = !state[it.id]?.doing; save(it.id, on ? { doing: true, done: false } : { doing: false }); });
+  const actions = el("div", { class: "actions" });
+  actions.append(prog, btn);
+  li.append(cb, body, preview, actions, wrap);
+  return li;
+}
+
+function render() {
+  let total = 0, done = 0;
+  PHASES.forEach(p => {
+    let pd = 0, pg = 0, visible = 0;
+    p.items.forEach(it => {
+      const s = state[it.id] || {};
+      const li = $("#item-" + it.id), cb = $("#cb-" + it.id);
+      cb.checked = !!s.done; cb.disabled = readOnly;
+      li.classList.toggle("is-done", !!s.done);
+      const np = $("#np-" + it.id), nb = $("#nb-" + it.id), wrap = li.querySelector(".note-wrap");
+      np.textContent = s.note || "";
+      if (wrap.hidden) { np.hidden = !s.note; nb.textContent = s.note ? "Edit note" : "Add note"; }
+      nb.hidden = readOnly;
+      const doing = !s.done && !!s.doing;
+      li.classList.toggle("is-doing", doing);
+      $("#st-" + it.id).hidden = !doing;
+      const pb = $("#pb-" + it.id);
+      pb.setAttribute("aria-pressed", String(doing)); pb.hidden = readOnly || !!s.done;
+      const show = filter === "all" || (filter === "done" && s.done) || (filter === "todo" && !s.done && !doing) || (filter === "doing" && doing) || (filter === "doc" && it.doc);
+      li.hidden = !show; if (show) visible++;
+      if (s.done) pd++;
+      if (doing) pg++;
+    });
+    $("#empty-" + p.id).hidden = visible > 0;
+    $("#pc-" + p.id).textContent = `${pd} / ${p.items.length}` + (pg ? ` · ${pg} in progress` : "");
+    $("#nav-" + p.id).classList.toggle("complete", pd === p.items.length);
+    total += p.items.length; done += pd;
+  });
+  const pct = total ? Math.round(done / total * 100) : 0;
+  $("#overall-fill").style.width = pct + "%";
+  $("#overall-track").setAttribute("aria-valuenow", pct);
+  $("#overall-count").textContent = `${done} / ${total} · ${pct}%`;
+}
+
+async function save(id, patch) {
+  if (readOnly) return;
+  state[id] = { ...(state[id] || { done: false, doing: false, note: "" }), ...patch };
+  render();
+  if (usingLocal || !db) { lsSave(); return; }
+  try {
+    await db.doc("progress/" + id).set({ done: !!state[id].done, doing: !!state[id].doing, note: state[id].note || "", updatedAt: new Date().toISOString() });
+    setSync("Saved");
+  } catch (e) {
+    if (e && e.code === "invalid_argument") { readOnly = true; setSync("View only: you can't change this checklist"); render(); }
+    else if (e && e.code === "quota_exceeded") setSync("Storage is full; the change wasn't saved");
+    else setSync("Couldn't save. Check your connection and try again");
+  }
+}
+function setSync(t) { $("#sync").textContent = t; }
+
+document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+  filter = b.dataset.filter;
+  document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c === b)));
+  render();
+}));
+
+build();
+render();
+
+(async () => {
+  try { db = window.claude?.use ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) {
+    usingLocal = true;
+    Object.assign(state, lsLoad());
+    setSync("Saved in this browser only");
+    render();
+    return;
+  }
+  const timeout = setTimeout(() => setSync("Can't reach saved progress yet"), 10000);
+  db.collection("progress").onSnapshot(snap => {
+    for (const k in state) delete state[k];
+    snap.docs.forEach(d => { const v = d.data() || {}; state[d.id] = { done: !!v.done, doing: !!v.doing, note: typeof v.note === "string" ? v.note : "" }; });
+    if (!snap.metadata.fromCache) { clearTimeout(timeout); setSync("Synced"); }
+    render();
+  }, err => {
+    clearTimeout(timeout);
+    setSync("Saved progress is unavailable right now");
+  });
+})();
+</script>

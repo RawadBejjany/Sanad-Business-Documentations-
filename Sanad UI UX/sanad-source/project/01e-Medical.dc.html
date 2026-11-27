@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Onboarding, medical information</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+button,input,select{font:inherit;color:inherit;margin:0}
+button{cursor:pointer}
+h1,h2,h3,p{margin:0}
+.mono{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;direction:ltr;unicode-bidi:isolate}
+@keyframes sn-pulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(2.6);opacity:0}}
+</style>
+</helmet>
+<div dir="ltr" lang="en" style="width:390px;height:844px;position:relative;overflow:hidden;display:flex;flex-direction:column;background:#FFFFFF;color:#101D36;font-family:'IBM Plex Sans','IBM Plex Sans Arabic',system-ui,sans-serif;font-size:15px;line-height:20px;-webkit-font-smoothing:antialiased"><div style="height:44px;flex:none"></div>
+<div style="height:48px;flex:none;display:flex;align-items:center;gap:4px;padding-inline:8px 20px">
+<a href="01d-Profile.dc.html" aria-label="Back" style="width:44px;height:44px;flex:none;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#101D36;flex:none;display:block"><path d="M20.25 12H3.75M10.5 5.25 3.75 12l6.75 6.75"/></svg></a>
+<div style="flex:1;display:flex;align-items:center"><dc-import name="Wordmark" tone="#101D36" size="17" hint-size="54px,22px"></dc-import></div>
+<span class="mono" style="font-size:13px;line-height:18px;font-weight:400;color:#64708A;">5 / 9</span>
+</div>
+<div aria-hidden="true" style="display:flex;gap:4px;flex:none;padding:0 20px"><span style="flex:1;height:3px;border-radius:2px;background:#2563EB"></span><span style="flex:1;height:3px;border-radius:2px;background:#2563EB"></span><span style="flex:1;height:3px;border-radius:2px;background:#2563EB"></span><span style="flex:1;height:3px;border-radius:2px;background:#2563EB"></span><span style="flex:1;height:3px;border-radius:2px;background:#2563EB"></span><span style="flex:1;height:3px;border-radius:2px;background:#DDE4EE"></span><span style="flex:1;height:3px;border-radius:2px;background:#DDE4EE"></span><span style="flex:1;height:3px;border-radius:2px;background:#DDE4EE"></span><span style="flex:1;height:3px;border-radius:2px;background:#DDE4EE"></span></div>
+<div style="flex:1;min-height:0;display:flex;flex-direction:column;padding:28px 20px 0">
+<h1 style="font-size:24px;line-height:30px;font-weight:600;color:#101D36;">Medical information</h1>
+<p style="margin-top:8px;font-size:15px;line-height:20px;font-weight:400;color:#45526B;">Optional. Shown to your family and to responders only during an emergency.</p>
+<div style="margin-top:24px;display:flex;flex-direction:column;gap:16px"><div role="radiogroup" aria-label="Blood type"><span style="display:block;margin-bottom:6px;font-size:13px;line-height:18px;font-weight:500;color:#45526B;">Blood type</span><div style="display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:8px"><button type="button" role="radio" aria-checked="false" class="mono" style="height:44px;border-radius:8px;border:1px solid #C5CFDE;background:#FFFFFF;font-size:15px;font-weight:400;color:#101D36">A+</button><button type="button" role="radio" aria-checked="false" class="mono" style="height:44px;border-radius:8px;border:1px solid #C5CFDE;background:#FFFFFF;font-size:15px;font-weight:400;color:#101D36">A−</button><button type="button" role="radio" aria-checked="false" class="mono" style="height:44px;border-radius:8px;border:1px solid #C5CFDE;background:#FFFFFF;font-size:15px;font-weight:400;color:#101D36">B+</button><button type="button" role="radio" aria-checked="false" class="mono" style="height:44px;border-radius:8px;border:1px solid #C5CFDE;background:#FFFFFF;font-size:15px;font-weight:400;color:#101D36">B−</button><button type="button" role="radio" aria-checked="false" class="mono" style="height:44px;border-radius:8px;border:1px solid #C5CFDE;background:#FFFFFF;font-size:15px;font-weight:400;color:#101D36">AB+</button><button type="button" role="radio" aria-checked="false" class="mono" style="height:44px;border-radius:8px;border:1px solid #C5CFDE;background:#FFFFFF;font-size:15px;font-weight:400;color:#101D36">AB−</button><button type="button" role="radio" aria-checked="true" class="mono" style="height:44px;border-radius:8px;border:2px solid #2563EB;background:#EAF1FE;font-size:15px;font-weight:600;color:#101D36">O+</button><button type="button" role="radio" aria-checked="false" class="mono" style="height:44px;border-radius:8px;border:1px solid #C5CFDE;background:#FFFFFF;font-size:15px;font-weight:400;color:#101D36">O−</button></div></div>
+<label style="display:flex;flex-direction:column;gap:6px;"><span style="font-size:13px;line-height:18px;font-weight:500;color:#45526B;">Conditions</span><input type="text" value="Asthma" style="height:52px;width:100%;border-radius:8px;border:1px solid #8792A8;background:#FFFFFF;padding:0 14px;font-size:17px;color:#101D36;"></label>
+<label style="display:flex;flex-direction:column;gap:6px;"><span style="font-size:13px;line-height:18px;font-weight:500;color:#45526B;">Allergies</span><input type="text" value="Penicillin" style="height:52px;width:100%;border-radius:8px;border:1px solid #8792A8;background:#FFFFFF;padding:0 14px;font-size:17px;color:#101D36;"></label>
+<label style="display:flex;flex-direction:column;gap:6px;"><span style="font-size:13px;line-height:18px;font-weight:500;color:#45526B;">Medications</span><input type="text" value="Salbutamol inhaler" style="height:52px;width:100%;border-radius:8px;border:1px solid #8792A8;background:#FFFFFF;padding:0 14px;font-size:17px;color:#101D36;"></label></div>
+</div>
+<div style="flex:none;display:flex;flex-direction:column;gap:4px;padding:16px 20px 24px"><a href="01f-Contact.dc.html" style="height:52px;flex:none;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;padding:0 16px;font-size:17px;line-height:24px;font-weight:500;background:#2563EB;color:#FFFFFF;border:1px solid #2563EB;"><span>Continue</span></a><a href="01f-Contact.dc.html" style="height:44px;flex:none;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;padding:0 16px;font-size:17px;line-height:24px;font-weight:500;background:transparent;color:#2563EB;border:1px solid transparent;"><span>Skip for now</span></a></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
