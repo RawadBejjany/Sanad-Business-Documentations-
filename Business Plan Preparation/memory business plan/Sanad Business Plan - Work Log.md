@@ -19,37 +19,40 @@ Source documents used: `Sanad.txt`, `Sanad Business Plan.docx`, `Sanad_Business_
 
 ## 2. Business plan progress
 
-| Section | Status |
-|---|---|
-| 1.1 The Problem | Written |
-| 1.2 The Solution | Written |
-| 1.3 Target Customers | Written |
-| 1.4 Business Model | Written |
-| 1.5 Current Status and Traction | To do |
-| 1.6 Funding Request | To do |
-| 2.1 Mission and Vision | Written |
-| 2.2 Value Proposition | Written |
-| 2.3 Legal Structure and Ownership | Written – placeholders: [Founder name], [SARL or SAL] |
-| 2.4 Location and Market Focus | Written – placeholder: [City] |
-| 3.1 Problem Statement | Written |
-| 3.2 The Lebanese Context | Written with sources (road safety, personal safety, elderly, connectivity) |
-| 3.3 Customer Validation Evidence | To do – needs interview and survey results |
-| 4.1 Product Overview | Written |
-| 4.2 Users and Roles | Written (table, 9 roles) |
-| 4.3 Modules and Features | Written (table) |
-| 4.4 Platforms | Written |
-| 4.5 Hardware | Written – 3 devices, cost placeholders |
-| 4.6 How an Alert Works | Written |
-| 4.7 Technical Limits | To do |
-| 4.8 Product Roadmap | To do |
-| 5.1 Customer Segments | Written |
-| 5.2 First Target Segment | Written |
-| 5.3 Market Size | Written (TAM / SAM / SOM table) |
-| 5.4 Market Trends | Written with sources |
-| 6.1 – 6.4 Competitive Analysis | Written (comparison table has cells to verify) |
-| 7 to 19 | To do |
+All 19 sections are written (completed 27 November 2026). The document contains about 120 yellow-highlighted placeholders: information only the founder can provide or verify.
 
-Yellow highlights in the document mark text you still need to fill in or verify.
+| Section | Placeholders to fill |
+|---|---|
+| 1.5 Current Status | Funding invested so far |
+| 1.6 Funding Request | Amount, number of months, user targets |
+| 2.3 Legal Structure | Founder name, SARL or SAL |
+| 2.4 Location | City |
+| 3.3 Customer Validation | All results (interviews, survey, landing page) |
+| 4.5 Hardware | Expected cost of each device |
+| 4.8 Product Roadmap | Target dates |
+| 5.3 Market Size | 18–35 age share (estimated at 30%) |
+| 6.3 Comparison Table | Google Pixel and Life360 cells to verify |
+| 7.2 Pricing Plans | Yearly prices, Family price, Business price |
+| 7.3 Free Trial | What happens after the trial (decision) |
+| 7.4 Unit Economics | Direct cost, CAC, LTV |
+| 8.1 Brand | Logo and visual identity |
+| 9.2 / 9.3 | Support response time, cloud, SMS and maps providers |
+| 10.1 Founder | Name, background, skills, role, motivation |
+| 10.3 Advisors | Names |
+| 11.2 / 11.5 | Hosting location, retention period, Red Cross status |
+| 12.1 Assumptions | Monthly churn, direct cost per user |
+| 12.2 / 12.3 Costs | All amounts (except app stores) |
+| 12.5 – 12.7 | Costs, profit/loss, cash, runway, break-even |
+| 13 Funding Request | Amount, use of funds, equity, valuation, investor rights |
+| 14 Milestones | Dates |
+| 15 KPIs | CAC target |
+| 18 Open Decisions | Decision dates |
+| 19.1 Appendix A | Flow diagrams from sanad_flows.drawio |
+
+Notes:
+- Revenue figures (12.4, 12.5) come from the startup plan scenario: 1,000 / 2,500 / 6,000 paying users at USD 4, assuming steady growth during each year (USD 24,000 / 84,000 / 204,000 gross per year).
+- KPI targets in section 15 are proposals, to be adjusted after the pilot.
+- The table of contents must be updated in Word: right-click it, choose Update Field, then Update entire table.
 
 ---
 
@@ -144,6 +147,7 @@ Yellow highlights in the document mark text you still need to fill in or verify.
   2. before section 4.1
   3. before section 4.3
   4. before section 6
+  5. before completing all sections
 - **scripts\\** – the scripts used to build the template and insert each section. `build.js` creates the original template; `lib.js` holds shared helpers; the `edit*.js` and `fix*.js` files are the individual section edits. They are kept for reference only and do not need to be run again.
 
 **Note on editing the Word file:** close the document in Word before asking for changes. Edits made while the file is open in Word cannot be saved.
